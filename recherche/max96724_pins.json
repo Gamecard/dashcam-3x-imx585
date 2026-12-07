@@ -1,0 +1,287 @@
+{
+ "1": [
+  "MFP0",
+  "I/O",
+  "Multifunktion: FSYNC (Prio 1) / LMN0 / GPIO0; Default disabled (Hi-Z, 1M Pulldown)"
+ ],
+ "2": [
+  "MFP1",
+  "I/O",
+  "Multifunktion: VS0/DE0/HS0, CNTL0/2 (GMSL1), LMN1, GPIO1; Default disabled"
+ ],
+ "3": [
+  "MFP2",
+  "I/O",
+  "Multifunktion: CNTL1/3 (GMSL1), LMN2, GPIO2; Default disabled"
+ ],
+ "4": [
+  "CFG0",
+  "Eingang (Strap)",
+  "Latch beim Power-up: I2C-Geraeteadresse (Tab. 7), Teiler nach VDDIO/GND"
+ ],
+ "5": [
+  "SIODP",
+  "Hochgeschw. I/O",
+  "GMSL-Link D, nichtinvertiert (unbenutzt: AC-Abschluss 50 Ohm nach GND lt. DB)"
+ ],
+ "6": [
+  "SIODN",
+  "Hochgeschw. I/O",
+  "GMSL-Link D, invertiert"
+ ],
+ "7": [
+  "VDD18",
+  "Versorgung",
+  "1,8-V-Analogversorgung"
+ ],
+ "8": [
+  "CAP_VDD",
+  "Versorgung/Ausgang",
+  "Entkopplung Kernversorgung (interner Regler), nur Kondensator"
+ ],
+ "9": [
+  "SIOCN",
+  "Hochgeschw. I/O",
+  "GMSL-Link C, invertiert"
+ ],
+ "10": [
+  "SIOCP",
+  "Hochgeschw. I/O",
+  "GMSL-Link C, nichtinvertiert"
+ ],
+ "11": [
+  "PWDNB",
+  "Eingang",
+  "Power-down aktiv low, 1M Pulldown intern; fuer Betrieb Pullup nach VDDIO"
+ ],
+ "12": [
+  "MFP3",
+  "I/O",
+  "Multifunktion: VS1/DE1/HS1, CNTL4 (GMSL1), LMN3, GPIO3; Default disabled"
+ ],
+ "13": [
+  "MFP4",
+  "I/O (OD)",
+  "Default LOCK (Open-Drain, 40k Pullup nach VDDIO) / GPIO4"
+ ],
+ "14": [
+  "MFP5",
+  "I/O (OD)",
+  "Default ERRB (Open-Drain, 40k Pullup nach VDDIO) / ERRB/LOCK / GPIO5"
+ ],
+ "15": [
+  "X1/OSC",
+  "Eingang",
+  "25-MHz-Quarz oder externer Takt (dann X2 offen)"
+ ],
+ "16": [
+  "X2",
+  "Ausgang",
+  "Quarz-Anschluss 2; bei externem Takt offen lassen"
+ ],
+ "17": [
+  "XRES",
+  "Analog",
+  "402 Ohm 1 % nach GND (Treiber-Kalibrierung)"
+ ],
+ "18": [
+  "SIOBP",
+  "Hochgeschw. I/O",
+  "GMSL-Link B, nichtinvertiert"
+ ],
+ "19": [
+  "SIOBN",
+  "Hochgeschw. I/O",
+  "GMSL-Link B, invertiert"
+ ],
+ "20": [
+  "CAP_VDD",
+  "Versorgung/Ausgang",
+  "Entkopplung Kernversorgung (zweiter Pin)"
+ ],
+ "21": [
+  "VDD18",
+  "Versorgung",
+  "1,8-V-Analogversorgung (zweiter Pin)"
+ ],
+ "22": [
+  "SIOAN",
+  "Hochgeschw. I/O",
+  "GMSL-Link A, invertiert"
+ ],
+ "23": [
+  "SIOAP",
+  "Hochgeschw. I/O",
+  "GMSL-Link A, nichtinvertiert"
+ ],
+ "24": [
+  "VDDIO",
+  "Versorgung",
+  "I/O-Versorgung 1,7-3,6 V (Spec 3,3 V oder 1,8 V)"
+ ],
+ "25": [
+  "CFG1/MFP6",
+  "Eingang (Strap)/I/O",
+  "Latch: Coax/STP, GMSL1/2, 6/3 Gbps (Tab. 8); danach GPIO_Aggregation/GPO6, sonst Hi-Z"
+ ],
+ "26": [
+  "SDA1/MFP7",
+  "I/O (OD)",
+  "Default I2C-Port-1 SDA (40k Pullup VDDIO) / FSYNC alt / VS2/DE2/HS2 / GPIO7"
+ ],
+ "27": [
+  "SCL1/MFP8",
+  "I/O (OD)",
+  "Default I2C-Port-1 SCL (40k Pullup VDDIO) / VS3/DE3/HS3 / GPIO8"
+ ],
+ "28": [
+  "SDA",
+  "I/O (OD)",
+  "I2C-Port-0 Daten, 40k Pullup nach VDDIO"
+ ],
+ "29": [
+  "SCL",
+  "I/O (OD)",
+  "I2C-Port-0 Takt, 40k Pullup nach VDDIO"
+ ],
+ "30": [
+  "VTERM",
+  "Versorgung",
+  "1,2-V-Versorgung der CSI-2-D/C-PHY"
+ ],
+ "31": [
+  "DA0P",
+  "MIPI-Ausgang",
+  "D-PHY Port A Daten 0 P (Alt: DC0P Port C, C-PHY A0A)"
+ ],
+ "32": [
+  "DA0N",
+  "MIPI-Ausgang",
+  "D-PHY Port A Daten 0 N"
+ ],
+ "33": [
+  "CKCP",
+  "MIPI-Ausgang",
+  "Default aus (4-Lane-Modus); Alt: CKAP(alt) Port-A-Takt; Port C Takt 2-Lane"
+ ],
+ "34": [
+  "CKCN",
+  "MIPI-Ausgang",
+  "Default aus (4-Lane-Modus); Alt: CKAN(alt) Port-A-Takt; Port C Takt 2-Lane"
+ ],
+ "35": [
+  "DA1P",
+  "MIPI-Ausgang",
+  "D-PHY Port A Daten 1 P"
+ ],
+ "36": [
+  "DA1N",
+  "MIPI-Ausgang",
+  "D-PHY Port A Daten 1 N"
+ ],
+ "37": [
+  "DA2P",
+  "MIPI-Ausgang",
+  "D-PHY Port A Daten 2 P (Alt: DD0P Port D)"
+ ],
+ "38": [
+  "DA2N",
+  "MIPI-Ausgang",
+  "D-PHY Port A Daten 2 N"
+ ],
+ "39": [
+  "CKAP",
+  "MIPI-Ausgang",
+  "D-PHY Port A Takt P (Default; Alt: CKDP Port D)"
+ ],
+ "40": [
+  "CKAN",
+  "MIPI-Ausgang",
+  "D-PHY Port A Takt N"
+ ],
+ "41": [
+  "DA3P",
+  "MIPI-Ausgang",
+  "D-PHY Port A Daten 3 P (Alt: DD1P Port D)"
+ ],
+ "42": [
+  "DA3N",
+  "MIPI-Ausgang",
+  "D-PHY Port A Daten 3 N"
+ ],
+ "43": [
+  "DB0P",
+  "MIPI-Ausgang",
+  "D-PHY Port B Daten 0 P (Alt: DE0P Port E, C-PHY B0A) - nur 96724/F"
+ ],
+ "44": [
+  "DB0N",
+  "MIPI-Ausgang",
+  "D-PHY Port B Daten 0 N"
+ ],
+ "45": [
+  "CKBP",
+  "MIPI-Ausgang",
+  "D-PHY Port B Takt P (Alt: CKEP)"
+ ],
+ "46": [
+  "CKBN",
+  "MIPI-Ausgang",
+  "D-PHY Port B Takt N"
+ ],
+ "47": [
+  "DB1P",
+  "MIPI-Ausgang",
+  "D-PHY Port B Daten 1 P (Alt: DE1P)"
+ ],
+ "48": [
+  "DB1N",
+  "MIPI-Ausgang",
+  "D-PHY Port B Daten 1 N"
+ ],
+ "49": [
+  "DB2P",
+  "MIPI-Ausgang",
+  "D-PHY Port B Daten 2 P (Alt: DF0P)"
+ ],
+ "50": [
+  "DB2N",
+  "MIPI-Ausgang",
+  "D-PHY Port B Daten 2 N"
+ ],
+ "51": [
+  "CKFP",
+  "MIPI-Ausgang",
+  "Default aus (4-Lane); Alt: CKBP(alt) Port-B-Takt; Port F Takt 2-Lane"
+ ],
+ "52": [
+  "CKFN",
+  "MIPI-Ausgang",
+  "Default aus (4-Lane); Alt: CKBN(alt) Port-B-Takt; Port F Takt 2-Lane"
+ ],
+ "53": [
+  "DB3P",
+  "MIPI-Ausgang",
+  "D-PHY Port B Daten 3 P (Alt: DF1P)"
+ ],
+ "54": [
+  "DB3N",
+  "MIPI-Ausgang",
+  "D-PHY Port B Daten 3 N"
+ ],
+ "55": [
+  "VDD",
+  "Versorgung",
+  "Kern 1,0 V (Regler umgangen) oder 1,2 V (interner Regler)"
+ ],
+ "56": [
+  "VDD",
+  "Versorgung",
+  "Kern 1,0/1,2 V (zweiter Pin)"
+ ],
+ "57": [
+  "EP",
+  "Masse",
+  "Exposed Pad = GND (EP als Pin \"57\")"
+ ]
+}

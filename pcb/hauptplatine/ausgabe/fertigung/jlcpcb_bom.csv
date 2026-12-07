@@ -1,0 +1,117 @@
+Comment,Designator,Footprint,LCSC Part #,MPN,Manufacturer,Quantity,Notes
+10n,"C1,C14,C74,C160,C161,C163,C164,C178,C180,C203,C213,C223",C_0402_1005Metric,C15195,10 nF X7R 0402,,12,Basic
+100n,C2,C_1206_3216Metric,C113894,CC1206KKX7RABB104 100 nF 200 V X7R 1206,YAGEO,1,Extended
+4u7,"C3,C10,C11",C_1210_3225Metric,C6120041,"4,7 µF 100 V X7S 1210",,3,Extended
+22u,"C4,C13",CP_Elec_6.3x7.7,C454662,"EEHZA1J220XP 22 µF 63 V Hybrid-Polymer Ø 6,3 × 7,7 (80 mΩ, 105 °C 10000 h)",Panasonic,2,Extended
+100n,"C5,C6,C20,C24,C32,C50,C52,C55,C57,C58,C59,C60,C61,C64,C65,C66,C68,C69,C70,C72,C79,C81,C82,C89,C101,C102,C107,C108,C109,C121,C122,C127,C128,C129,C141,C142,C147,C148,C149,C166,C167,C169,C170,C172,C173,C175,C176,C192,C193,C200,C210,C220,C232,C233",C_0402_1005Metric,C1525,CL05B104KO5NNNC 100 nF 16 V X7R 0402,Samsung Electro-Mechanics,54,Basic
+100n,"C7,C9,C12",C_0603_1608Metric,C15725,100 nF 100 V X7R 0603,,3,Extended
+47u,C8,CP_EIA-3528-21_Kemet-B,C123253,CA45-B010K476T 47 µF 10 V Tantal Gehäuse B,,1,Extended
+10p,C15,C_0402_1005Metric,C32949,10 pF C0G 0402,,1,Basic
+22u,"C16,C17,C18,C19,C21,C22,C34,C35,C36,C234,C235,C236",C_1206_3216Metric,C12891,CL31A226KAHNNNE 22 µF 25 V X5R 1206,Samsung Electro-Mechanics,12,Basic
+1u,"C25,C87,C88,C156",C_0603_1608Metric,C15849,CL10A105KB8NNNC 1 µF 50 V X5R 0603,Samsung Electro-Mechanics,4,Basic
+4n7,C26,C_0603_1608Metric,C12164,"0603B472K101NT 4,7 nF 100 V X7R 0603",FH (Guangdong Fenghua),1,Extended
+10u,C30,C_0805_2012Metric,C15850,CL21A106KAYNNNE 10 µF 25 V X5R 0805,Samsung Electro-Mechanics,1,Basic
+100n,"C31,C204,C214,C224",C_0603_1608Metric,C14663,CC0603KRX7R9BB104 100 nF 50 V X7R 0603,YAGEO,4,Basic
+22n,"C33,C237",C_0402_1005Metric,C1532,0402B223K500NT 22 nF 50 V X7R 0402,FH (Guangdong Fenghua),2,Basic
+10u,"C37,C38,C39,C40,C41,C42,C56,C71,C78,C80,C83,C84,C85,C86,C90,C100,C120,C140,C150,C151,C152,C153,C154,C155,C162,C165,C168,C171,C174,C177,C179,C181,C230,C231",C_0603_1608Metric,C19702,CL10A106KP8NNNC 10 µF 10 V X5R 0603 (nur ≤ 5-V-Netze),Samsung Electro-Mechanics,34,Basic
+4u7,C51,C_0603_1608Metric,C19666,"CL10A475KO8NNNC 4,7 µF 16 V X5R 0603",Samsung Electro-Mechanics,1,Basic
+8p2,"C53,C54",C_0402_1005Metric,C1579,"8,2 pF C0G 0402",,2,Extended
+22u,"C62,C63,C67",C_0805_2012Metric,C45783,CL21A226MAQNNNE 22 µF 25 V X5R 0805,Samsung Electro-Mechanics,3,Basic
+47p,"C73,C238",C_0402_1005Metric,C1567,47 pF C0G 0402,,2,Basic
+100n,"C103,C104,C105,C106,C123,C124,C125,C126,C143,C144,C145,C146,C201,C202,C211,C212,C221,C222",C_0402_1005Metric,C307331,"CL05B104KB54PNC 100 nF 50 V X7R 0402 (Koax-Koppel-C, PoC 12 V)",Samsung Electro-Mechanics,18,Basic
+12p,"C190,C191",C_0402_1005Metric,C1547,0402CG120J500NT 12 pF C0G 0402,FH,2,Basic
+SMBJ40A,D1,D_SMB,C157525,SMBJ40A,Littelfuse,1,Extended; Pin 1/Drehung in der JLC-Vorschau prüfen
+SMBJ100A,D2,D_SMB,C151249,SMBJ100A,Littelfuse,1,Extended; Pin 1/Drehung in der JLC-Vorschau prüfen
+1N4148W,"D3,D4",D_SOD-123,C81598,1N4148W 75 V SOD-123,Semtech,2,Basic; Pin 1/Drehung in der JLC-Vorschau prüfen
+TPD4E05U06,"D5,D6,D21,D22,D23,D24,D25,D26",USON-10_2.5x1.0mm_P0.5mm,C138714,TPD4E05U06DQAR,Texas Instruments,8,Extended; Pin 1/Drehung in der JLC-Vorschau prüfen
+SMBJ58CA,D7,D_SMB,C151267,SMBJ58CA,Littelfuse,1,Extended; Pin 1/Drehung in der JLC-Vorschau prüfen
+USBLC6-2SC6,"D8,D27",SOT-23-6,C7519,USBLC6-2SC6,STMicroelectronics,2,Extended; Pin 1/Drehung in der JLC-Vorschau prüfen
+SMBJ20A,D9,D_SMB,C151257,SMBJ20A,Littelfuse,1,Extended; Pin 1/Drehung in der JLC-Vorschau prüfen
+LED grün,D10,LED_0805_2012Metric,C2297,KT-0805G,Hubei KENTO,1,Basic; Pin 1/Drehung in der JLC-Vorschau prüfen
+SMF5.0A,D11,D_SOD-123F,C46956403,SMF5.0A,,1,Extended; Pin 1/Drehung in der JLC-Vorschau prüfen
+B340A,D12,D_SMA,C85098,"B340A-13-F Schottky 40 V 3 A SMA, TJ bis 150 °C, RθJT 25 K/W",Diodes Incorporated,1,Extended; Pin 1/Drehung in der JLC-Vorschau prüfen
+4A,F1,Fuse_1206_3216Metric,C136349,"JFC1206-1400FS Sicherung 4 A flink, 63 V, 1206",JDTfuse,1,Extended
+120R@100MHz,FB1,L_0603_1608Metric,C14709,BLM18PG121SN1D,Murata,1,Basic
+M2-Mutter SMD,"H5,H6,H7",Mutter_SMD_M2_D4.35_H2.5,C49236518,SMTWEM225STR,yiyuanxny,3,Extended
+SWD,J2,JST_SH_BM05B-SRSS-TB_1x05-1MP_P1.00mm_Vertical,C160391,BM05B-SRSS-TB(LF)(SN),JST,1,Extended; Pin 1/Drehung in der JLC-Vorschau prüfen
+JST SH 4,J3,JST_SH_BM04B-SRSS-TB_1x04-1MP_P1.00mm_Vertical,C51940129,"XY-BM04B-SRSS-TB (Nachbau JST BM04B, stehend)",XYECONN,1,Extended; Pin 1/Drehung in der JLC-Vorschau prüfen
+USB-C Service,J4,USB_C_Receptacle_Amphenol_12401610E4-2A,C5119948,12401610E4#2A,Amphenol,1,Extended; Pin 1/Drehung in der JLC-Vorschau prüfen
+M.2 M-Key H4.2,J5,TE_M.2_M_2x38-1MP_P0.5mm,C30167366,X1302WVS-67CM-LPV01,XKB Connection,1,Extended; Pin 1/Drehung in der JLC-Vorschau prüfen
+M.2 E-Key,J6,TE_M.2_E_2x38-1MP_P0.5mm,C3020019,AS0BC21-S30BE-7H,Foxconn,1,Extended; Pin 1/Drehung in der JLC-Vorschau prüfen
+U.FL,J7,U.FL_Hirose_U.FL-R-SMT-1_Vertical,C88373,U.FL-R-SMT-1(10),Hirose (HRS),1,Extended; Pin 1/Drehung in der JLC-Vorschau prüfen
+"3,5-mm-Klinke",J8,Jack_3.5mm_KoreanHropartsElec_PJ-327F-5A_Horizontal,C128989,PJ-327F-5A,Korean Hroparts Elec,1,Extended; Pin 1/Drehung in der JLC-Vorschau prüfen
+Kamera 1,J11,USB_C_Receptacle_Amphenol_12401610E4-2A,C5119948,12401610E4#2A,Amphenol,1,Extended; Pin 1/Drehung in der JLC-Vorschau prüfen
+Kamera 2,J12,USB_C_Receptacle_Amphenol_12401610E4-2A,C5119948,12401610E4#2A,Amphenol,1,Extended; Pin 1/Drehung in der JLC-Vorschau prüfen
+Kamera 3,J13,USB_C_Receptacle_Amphenol_12401610E4-2A,C5119948,12401610E4#2A,Amphenol,1,Extended; Pin 1/Drehung in der JLC-Vorschau prüfen
+Kamera 1 Koax,J14,FAKRA_Kinghelm_KH-FAKRA-Z-CB_Kante,C5365914,"KH-FAKRA-Z-CB (FAKRA-Randbuchse, Codierung Z)",Kinghelm,1,Extended; Pin 1/Drehung in der JLC-Vorschau prüfen
+Kamera 2 Koax,J15,FAKRA_Kinghelm_KH-FAKRA-Z-CB_Kante,C5365914,"KH-FAKRA-Z-CB (FAKRA-Randbuchse, Codierung Z)",Kinghelm,1,Extended; Pin 1/Drehung in der JLC-Vorschau prüfen
+Kamera 3 Koax,J16,FAKRA_Kinghelm_KH-FAKRA-Z-CB_Kante,C5365914,"KH-FAKRA-Z-CB (FAKRA-Randbuchse, Codierung Z)",Kinghelm,1,Extended; Pin 1/Drehung in der JLC-Vorschau prüfen
+"2,2µH",L1,L_Bourns_SRP7028A_7.3x6.6mm,C351115,"YSPI0730-2R2M 2,2 µH Isat 14 A, 8,5 A, 20 mΩ, 7,1 × 6,6",YJYCOIN,1,Extended
+1µH,L2,L_Cenker_CKCS4020,C19274346,CYA0420-1.0UH (Isat 7 A; Land gegen Datenblatt prüfen),,1,Extended
+"2,2µH",L3,L_Cenker_CKCS4020,C54620130,"PNR4020-2R2M 2,2 µH, Isat 6,1 A, Irms 4,3 A, 48 mΩ, 4 × 4 × 2",APV,1,Extended
+"2,2µH","L4,L5,L7,L8",L_1008_2520Metric,C19634045,"PNR252012-2R2M 2,2 µH, Isat 2,6 A, Irms 1,9 A, 120 mΩ, 2,5 × 2,0 × 1,2",APV,4,Extended
+27nH,L6,L_0402_1005Metric,C12669,27 nH 0402 HF-Drossel (Murata LQG15),,1,Extended
+560nH,"L9,L11,L13",L_0402_1005Metric,C269831,"LQW15CNR56J10D 560 nH 0402 (300 mA, 0,71 Ω), PoC Leitungsseite",Murata,3,Extended
+22µH,"L10,L12,L14",L_1210_3225Metric,C20598931,1210POC-223MRC 22 µH PoC-Drossel 1210,Coilcraft,3,Extended
+10µH,L15,L_FAUKU_GSM0650_7.5x6.6mm,C51933843,"GSM0650-100-M 10 µH, Isat 6,5 A, Irms 5,5 A, 47,5 mΩ, 7,5 × 6,6 × 5,0",FAUKU,1,Extended
+BSC093N15NS5,"Q1,Q7",TDSON-8-1,C454270,BSC093N15NS5,Infineon,2,Extended; Pin 1/Drehung in der JLC-Vorschau prüfen
+2N7002,"Q2,Q3,Q4,Q6",SOT-23,C8545,2N7002,Changjiang Electronics,4,Basic; Pin 1/Drehung in der JLC-Vorschau prüfen
+AO3401A,Q5,SOT-23,C15127,AO3401A P-MOSFET 30 V SOT-23,AOS,1,Basic; Pin 1/Drehung in der JLC-Vorschau prüfen
+220k,"R1,R236",R_0402_1005Metric,C25767,Widerstand 220k 1 % 0402,UNI-ROYAL,2,Extended (Preferred)
+33k,"R2,R4",R_0402_1005Metric,C25779,Widerstand 33k 1 % 0402,UNI-ROYAL,2,Basic
+220k,R3,R_0805_2012Metric,C17556,0805W8F2203T5E 220 kΩ 1 % 0805 (150 V),UNI-ROYAL,1,Basic
+470,R5,R_1206_3216Metric,C844431,"CRCW1206470RFKEAHP 470 Ω 1 % 1206 (0,75 W, pulsfest)",Vishay,1,Extended
+1M4,R6,R_0805_2012Metric,C407423,"0805W8F1404T5E 1,4 MΩ 1 % 0805 (150 V)",UNI-ROYAL,1,Extended
+180k,"R7,R230",R_0402_1005Metric,C25760,Widerstand 180k 1 % 0402,UNI-ROYAL,2,Extended
+20k,"R8,R20,R63,R152,R231,R237",R_0402_1005Metric,C25765,Widerstand 20k 1 % 0402,UNI-ROYAL,6,Basic
+100k,"R9,R13,R17,R36,R50,R51,R52,R54,R57,R90,R92,R104,R124,R144,R203,R205,R213,R215,R223,R225",R_0402_1005Metric,C25741,Widerstand 100k 1 % 0402,UNI-ROYAL,20,Basic
+44k2,"R10,R157",R_0402_1005Metric,C25895,Widerstand 44k2 1 % 0402,UNI-ROYAL,2,Extended
+243k,R11,R_0402_1005Metric,C43249,Widerstand 243k 1 % 0402,UNI-ROYAL,1,Extended
+68k,"R12,R32,R34",R_0402_1005Metric,C36871,Widerstand 68k 1 % 0402,UNI-ROYAL,3,Extended (Preferred)
+200k,R14,R_0402_1005Metric,C25764,Widerstand 200k 1 % 0402,UNI-ROYAL,1,Basic
+49k9,R15,R_0402_1005Metric,C25897,Widerstand 49k9 1 % 0402,UNI-ROYAL,1,Extended (Preferred)
+3m,R16,R_1206_3216Metric,C601095,HoLR1206-1W-3mR-1%-75ppm 3 mΩ 1 % 1 W 1206,Milliohm,1,Extended
+0,"R18,R19",R_0402_1005Metric,C17168,Widerstand 0 1 % 0402,UNI-ROYAL,2,Basic
+3M57,R21,R_0402_1005Metric,C2766825,Widerstand 3M57 1 % 0402,UNI-ROYAL,1,Extended
+499k,"R22,R25",R_0402_1005Metric,C25793,Widerstand 499k 1 % 0402,UNI-ROYAL,2,Extended
+1M74,R23,R_0402_1005Metric,C477225,Widerstand 1M74 1 % 0402,UNI-ROYAL,1,Extended
+365k,R24,R_0402_1005Metric,C27006,Widerstand 365k 1 % 0402,UNI-ROYAL,1,Extended
+1M,"R26,R27",R_0402_1005Metric,C26083,Widerstand 1M 1 % 0402,UNI-ROYAL,2,Basic
+22k,R28,R_0402_1005Metric,C25768,Widerstand 22k 1 % 0402,UNI-ROYAL,1,Basic
+2k2,"R29,R80,R158,R159",R_0402_1005Metric,C25879,Widerstand 2k2 1 % 0402,UNI-ROYAL,4,Basic
+47k,R30,R_0402_1005Metric,C25792,Widerstand 47k 1 % 0402,UNI-ROYAL,1,Basic
+15k,"R31,R33,R35,R151",R_0402_1005Metric,C25756,Widerstand 15k 1 % 0402,UNI-ROYAL,4,Basic
+10k,"R53,R55,R62,R64,R65,R70,R71,R72,R73,R74,R75,R77,R91,R100,R120,R140,R150,R153,R155,R162",R_0402_1005Metric,C25744,Widerstand 10k 1 % 0402,UNI-ROYAL,20,Basic
+1k,"R56,R101,R102,R103,R121,R122,R123,R141,R142,R143,R204,R214,R224",R_0402_1005Metric,C11702,Widerstand 1k 1 % 0402,UNI-ROYAL,13,Basic
+4k7,"R58,R59",R_0402_1005Metric,C25900,Widerstand 4k7 1 % 0402,UNI-ROYAL,2,Basic
+10,R76,R_0402_1005Metric,C25077,Widerstand 10 1 % 0402,UNI-ROYAL,1,Basic
+100,R81,R_0402_1005Metric,C25076,Widerstand 100 1 % 0402,UNI-ROYAL,1,Basic
+402,R154,R_0402_1005Metric,C41042,Widerstand 402 1 % 0402,UNI-ROYAL,1,Extended
+56k2,R156,R_0402_1005Metric,C54968,Widerstand 56k2 1 % 0402,UNI-ROYAL,1,Extended
+49R9,"R160,R161,R200,R210,R220",R_0402_1005Metric,C25120,Widerstand 49R9 1 % 0402,UNI-ROYAL,5,Basic
+5k1,"R201,R211,R221",R_0402_1005Metric,C25905,Widerstand 5k1 1 % 0402,UNI-ROYAL,3,Basic
+150k,"R202,R212,R222",R_0402_1005Metric,C25755,Widerstand 150k 1 % 0402,UNI-ROYAL,3,Extended (Preferred)
+82k,R232,R_0402_1005Metric,C4142,Widerstand 82k 1 % 0402,UNI-ROYAL,1,Extended
+6k8,R235,R_0402_1005Metric,C25917,Widerstand 6k8 1 % 0402,UNI-ROYAL,1,Extended (Preferred)
+Taster,"SW1,SW2,SW3",SW_Push_1P1T_XKB_TS-1187A,C318884,TS-1187A-B-A-B,XKB Connection,3,Basic; Pin 1/Drehung in der JLC-Vorschau prüfen
+Radxa CM5 (RK3588S),U1,RadxaCM5_3xDF40C-100DS-0.4V51,C597931,DF40C-100DS-0.4V(51),Hirose (HRS),1,Extended; Pin 1/Drehung in der JLC-Vorschau prüfen
+LTC4368-1,U2,MSOP-10_3x3mm_P0.5mm,C688391,LTC4368HMS-1#PBF,Analog Devices,1,Extended; Pin 1/Drehung in der JLC-Vorschau prüfen
+LM2936-3.3,U3,SOT-223-3_TabPin2,C2872050,LM2936MPX-3.3/NOPB,Texas Instruments,1,Extended; Pin 1/Drehung in der JLC-Vorschau prüfen
+LT8645S,U4,LQFN-32_6x4mm_P0.5mm_LT8645S,C514430,LT8645SEV#PBF,Analog Devices,1,Extended; Pin 1/Drehung in der JLC-Vorschau prüfen
+MAX38888,U5,TDFN-14-1EP_3x3mm_P0.4mm_EP1.78x2.35mm,C2931491,MAX38888ATD+T,Analog Devices,1,Extended; Pin 1/Drehung in der JLC-Vorschau prüfen
+TPS62933,U6,SOT-583-8,C3200405,TPS62933DRLR,Texas Instruments,1,Extended; Pin 1/Drehung in der JLC-Vorschau prüfen
+TLV62569,"U7,U8,U31,U32",SOT-23-5,C141836,TLV62569DBVR,Texas Instruments,4,Extended; Pin 1/Drehung in der JLC-Vorschau prüfen
+STM32G030K6T6,U10,LQFP-32_7x7mm_P0.8mm,C529331,STM32G030K6T6,STMicroelectronics,1,Extended; Pin 1/Drehung in der JLC-Vorschau prüfen
+LIS3DH,U11,LGA-16_3x3mm_P0.5mm_LayoutBorder3x5y,C15134,LIS3DHTR,STMicroelectronics,1,Extended; Pin 1/Drehung in der JLC-Vorschau prüfen
+MAX-M10S,U12,ublox_MAX,C4153167,MAX-M10S-00B,u-blox,1,Extended; Pin 1/Drehung in der JLC-Vorschau prüfen
+ES8388,U13,QFN-28-1EP_4x4mm_P0.45mm_EP2.6x2.6mm,C365736,ES8388,Everest Semiconductor,1,Extended; Pin 1/Drehung in der JLC-Vorschau prüfen
+FUSB302B,U14,WQFN-14-1EP_2.5x2.5mm_P0.5mm_EP1.45x1.45mm,C132291,FUSB302BMPX,onsemi,1,Extended; Pin 1/Drehung in der JLC-Vorschau prüfen
+TPS2051C,"U21,U23",SOT-23-5,C129581,TPS2051CDBVR,Texas Instruments,2,Extended; Pin 1/Drehung in der JLC-Vorschau prüfen
+TPS2065C,U22,SOT-23-5,C353882,TPS2065CDBVR,Texas Instruments,1,Extended; Pin 1/Drehung in der JLC-Vorschau prüfen
+HD3SS3212,"U24,U25,U26,U27,U28,U29",DHVQFN-20-1EP_2.5x4.5mm_P0.5mm_EP1x3mm,C544517,HD3SS3212IRKSR,Texas Instruments,6,Extended; Pin 1/Drehung in der JLC-Vorschau prüfen
+MAX96724,U30,QFN-56-1EP_8x8mm_P0.5mm_EP5.6x5.6mm,C27243025,MAX96724GTN/VY+T,Analog Devices,1,Extended; Pin 1/Drehung in der JLC-Vorschau prüfen
+AP2112K-1.2,U33,SOT-23-5,C460310,AP2112K-1.2TRG1,Diodes Inc.,1,Extended; Pin 1/Drehung in der JLC-Vorschau prüfen
+TPS25961,"U34,U35,U36",WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm,C5571272,TPS25961DRVR,Texas Instruments,3,Extended; Pin 1/Drehung in der JLC-Vorschau prüfen
+TPS61175,U37,Texas_HTSSOP-14-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask2.6x2.59mm_ThermalVias,C43276,TPS61175PWPR,Texas Instruments,1,Extended; Pin 1/Drehung in der JLC-Vorschau prüfen
+"32,768 kHz",Y1,Crystal_SMD_3215-2Pin_3.2x1.5mm,C7528807,"32,768 kHz 3215 CL 7 pF (Prüfliste Abschn. 9: ESR/LSEDRV beachten)",,1,Extended
+25 MHz,Y2,Crystal_SMD_3225-4Pin_3.2x2.5mm,C20612972,SX32Y025000BA1T001 25 MHz 10 pF,Yangxing Tech,1,Extended

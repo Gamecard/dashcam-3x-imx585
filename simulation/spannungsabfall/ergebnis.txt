@@ -1,0 +1,203 @@
+KL30 Iterationen 145 Restfehler 7.5e-10 Bilanz {}
+  Q1 Drain (Pin 5, LTC4368-Schalter) 3.600 A  11.8 mV
+VIN_SCHUTZ Iterationen 213 Restfehler 7.1e-10 Bilanz {}
+  U4 VIN (LT8645S) 3.590 A  6.9 mV
+  D3 (3V3_AO-ODER) 0.010 A  0.7 mV
+5V_SYS Iterationen 2021 Restfehler 1.0e-09 Bilanz {}
+  U1 (6 Pins)      2.500 A  39.9 mV
+  U6 (3V3_M2)      1.880 A  25.7 mV
+  U7 (WLAN)        0.750 A  16.8 mV
+  U8 (3V3_SYS)     0.189 A  20.4 mV
+  U31 (1V0)        0.180 A  30.5 mV
+  U32 (1V8)        0.143 A  31.1 mV
+  U21 (Kamera 1)   0.450 A  34.2 mV
+  U22 (Kamera 2)   0.450 A  31.9 mV
+  U23 (Kamera 3)   0.450 A  26.9 mV
+  Q5 (Lüfterschalter) 0.250 A  30.0 mV
+3V3_M2 Iterationen 158 Restfehler 7.5e-10 Bilanz {}
+  J5 (3V3-Pins)    2.500 A  7.6 mV
+3V3_WLAN Iterationen 168 Restfehler 6.1e-10 Bilanz {}
+  J6 (3V3-Pins)    1.000 A  2.7 mV
+3V3_SYS Iterationen 1142 Restfehler 8.6e-10 Bilanz {}
+  U12 7+8          0.050 A  0.5 mV
+  U33              0.080 A  5.3 mV
+  FB1              0.050 A  10.0 mV
+  U24              0.020 A  8.1 mV
+  U25              0.020 A  8.8 mV
+  U26              0.020 A  9.3 mV
+VCAP Iterationen 77 Restfehler 7.1e-10 Bilanz {}
+  L2.1 (Spulenstrom) 2.500 A  2.8 mV
+CAM1_VBUS Iterationen 78 Restfehler 4.3e-10 Bilanz {}
+  J11 (A4/A9/B4/B9) 0.450 A  1.5 mV
+CAM2_VBUS Iterationen 76 Restfehler 7.8e-10 Bilanz {}
+  J12 (A4/A9/B4/B9) 0.450 A  1.5 mV
+CAM3_VBUS Iterationen 78 Restfehler 7.0e-10 Bilanz {}
+  J13 (A4/A9/B4/B9) 0.450 A  1.6 mV
+5V_SYS_KOAX Iterationen 2009 Restfehler 9.8e-10 Bilanz {}
+  U1 (6 Pins)      2.500 A  40.0 mV
+  U6 (3V3_M2)      1.880 A  25.8 mV
+  U7 (WLAN)        0.750 A  16.9 mV
+  U8 (3V3_SYS)     0.189 A  20.5 mV
+  U31 (1V0)        0.180 A  30.6 mV
+  U32 (1V8)        0.143 A  31.2 mV
+  Q5 (Lüfterschalter) 0.250 A  30.1 mV
+  F1 (Koax-Wandler) 1.638 A  8.9 mV
+POC_VIN Iterationen 24 Restfehler 5.7e-10 Bilanz {}
+  L15.1 (Drossel)  1.638 A  0.4 mV
+POC_12V Iterationen 109 Restfehler 5.8e-10 Bilanz {}
+  U34 IN (Kamera 1) 0.190 A  2.0 mV
+  U35 IN (Kamera 2) 0.190 A  1.5 mV
+  U36 IN (Kamera 3) 0.190 A  2.3 mV
+GND Iterationen 2137 Restfehler 9.9e-10
+  GND U1 (6 Pins)              2.500 A  3.6 mV  (Senke 5V)
+  GND U6 (3V3_M2)              1.880 A  2.6 mV  (Senke 5V)
+  GND U7 (WLAN)                0.750 A  2.2 mV  (Senke 5V)
+  GND U8 (3V3_SYS)             0.189 A  1.8 mV  (Senke 5V)
+  GND U31 (1V0)                0.180 A  2.5 mV  (Senke 5V)
+  GND U32 (1V8)                0.143 A  2.6 mV  (Senke 5V)
+  GND Q5 (Lüfterschalter)      0.250 A  2.6 mV  (Senke 5V)
+  GND J5 GND-Pins              2.500 A  2.2 mV  (Senke M2)
+  GND J6 GND-Pins              1.000 A  1.1 mV  (Senke WLAN)
+  GND U12                      0.050 A  0.4 mV  (Senke SYS)
+  GND U33                      0.080 A  1.2 mV  (Senke SYS)
+  GND FB1                      0.050 A  -0.7 mV  (Senke SYS)
+  GND U24                      0.020 A  0.8 mV  (Senke SYS)
+  GND U25                      0.020 A  0.7 mV  (Senke SYS)
+  GND U26                      0.020 A  0.3 mV  (Senke SYS)
+  GND J11 GND (Kamera 1)       0.450 A  2.1 mV  (Senke 5V)
+  GND J12 GND (Kamera 2)       0.450 A  1.9 mV  (Senke 5V)
+  GND J13 GND (Kamera 3)       0.450 A  1.5 mV  (Senke 5V)
+  GND U4 GND (Buck-Eingang)    3.600 A  0.9 mV  (Senke IN)
+===== KL30 (Bahnen/Vias/Fläche)
+  Vias im Netz 0  mit >= 1 A: 0
+  Bahn  I=1.19 A  dT=5 K (IPC-2221 außen)  F.Cu  w=0.60 mm  Mitte (77.9|14.8)  Länge 10.5 mm
+  Bahn  I=0.84 A  dT=2 K (IPC-2221 außen)  F.Cu  w=0.60 mm  Mitte (74.2|26.5)  Länge 15.9 mm
+  Bahn  I=0.52 A  dT=1 K (IPC-2221 außen)  F.Cu  w=0.60 mm  Mitte (80.8|10.2)  Länge 2.5 mm
+  Fläche J=1.83 A/mm  F.Cu  Füllgrad 1.00  (75.2|17.6)  dT=5 K (IPC-2221, 1 mm breiter Streifen, außen)
+  Fläche J=1.38 A/mm  F.Cu  Füllgrad 1.00  (79.6|12.0)  dT=3 K (IPC-2221, 1 mm breiter Streifen, außen)
+  Fläche J=1.21 A/mm  F.Cu  Füllgrad 1.00  (74.0|24.4)  dT=2 K (IPC-2221, 1 mm breiter Streifen, außen)
+===== VIN_SCHUTZ (Bahnen/Vias/Fläche)
+  Vias im Netz 5  mit >= 1 A: 0
+  Bahn  I=1.20 A  dT=3 K (IPC-2221 außen)  F.Cu  w=0.80 mm  Mitte (89.6|37.1)  Länge 4.9 mm
+  Bahn  I=0.81 A  dT=1 K (IPC-2221 außen)  B.Cu  w=1.00 mm  Mitte (83.4|48.7)  Länge 9.6 mm
+  Bahn  I=0.62 A  dT=1 K (IPC-2221 außen)  F.Cu  w=0.80 mm  Mitte (92.0|33.9)  Länge 3.8 mm
+  Via   I=0.90 A  dT=4 K  (86.7|37.1) Bohrung 0.25 mm
+  Via   I=0.90 A  dT=4 K  (86.1|37.1) Bohrung 0.25 mm
+  Via   I=0.90 A  dT=4 K  (87.4|53.5) Bohrung 0.25 mm
+  Fläche J=1.62 A/mm  F.Cu  Füllgrad 0.56  (89.6|37.6)  dT=4 K (IPC-2221, 1 mm breiter Streifen, außen)
+  Fläche J=0.92 A/mm  B.Cu  Füllgrad 0.56  (82.8|50.0)  dT=1 K (IPC-2221, 1 mm breiter Streifen, außen)
+  Fläche J=0.81 A/mm  B.Cu  Füllgrad 1.00  (84.8|38.4)  dT=1 K (IPC-2221, 1 mm breiter Streifen, außen)
+===== 5V_SYS (Bahnen/Vias/Fläche)
+  Vias im Netz 85  mit >= 1 A: 0
+  Bahn  I=0.07 A  dT=0 K (IPC-2221 außen)  F.Cu  w=0.50 mm  Mitte (38.8|118.1)  Länge 0.9 mm
+  Bahn  I=0.07 A  dT=0 K (IPC-2221 außen)  F.Cu  w=0.50 mm  Mitte (39.5|118.1)  Länge 0.9 mm
+  Bahn  I=0.07 A  dT=0 K (IPC-2221 außen)  F.Cu  w=0.70 mm  Mitte (40.1|117.7)  Länge 0.2 mm
+  Via   I=0.80 A  dT=3 K  (101.1|51.8) Bohrung 0.25 mm
+  Via   I=0.63 A  dT=2 K  (101.1|42.0) Bohrung 0.25 mm
+  Via   I=0.62 A  dT=2 K  (77.0|67.3) Bohrung 0.25 mm
+  Fläche J=1.04 A/mm  In2.Cu  Füllgrad 1.00  (84.4|81.6)  dT=29 K (IPC-2221, 1 mm breiter Streifen, innen)
+  Fläche J=0.84 A/mm  In2.Cu  Füllgrad 0.50  (103.2|15.2)  dT=18 K (IPC-2221, 1 mm breiter Streifen, innen)
+  Fläche J=0.80 A/mm  In2.Cu  Füllgrad 1.00  (92.8|81.2)  dT=16 K (IPC-2221, 1 mm breiter Streifen, innen)
+===== 3V3_M2 (Bahnen/Vias/Fläche)
+  Vias im Netz 0  mit >= 1 A: 0
+  Bahn  I=0.45 A  dT=2 K (IPC-2221 außen)  F.Cu  w=0.30 mm  Mitte (73.2|81.9)  Länge 11.6 mm
+  Bahn  I=0.68 A  dT=1 K (IPC-2221 außen)  F.Cu  w=0.80 mm  Mitte (78.2|72.3)  Länge 11.7 mm
+  Bahn  I=0.53 A  dT=0 K (IPC-2221 außen)  F.Cu  w=0.80 mm  Mitte (71.8|72.8)  Länge 1.3 mm
+  Fläche J=1.23 A/mm  F.Cu  Füllgrad 1.00  (72.8|78.4)  dT=2 K (IPC-2221, 1 mm breiter Streifen, außen)
+  Fläche J=1.17 A/mm  F.Cu  Füllgrad 0.88  (72.8|73.6)  dT=2 K (IPC-2221, 1 mm breiter Streifen, außen)
+  Fläche J=1.11 A/mm  F.Cu  Füllgrad 1.00  (82.8|71.6)  dT=2 K (IPC-2221, 1 mm breiter Streifen, außen)
+===== 3V3_WLAN (Bahnen/Vias/Fläche)
+  Vias im Netz 2  mit >= 1 A: 0
+  Bahn  I=0.13 A  dT=0 K (IPC-2221 außen)  F.Cu  w=0.30 mm  Mitte (76.5|115.4)  Länge 3.9 mm
+  Bahn  I=0.12 A  dT=0 K (IPC-2221 außen)  F.Cu  w=0.30 mm  Mitte (83.0|110.8)  Länge 12.9 mm
+  Bahn  I=0.10 A  dT=0 K (IPC-2221 außen)  B.Cu  w=0.30 mm  Mitte (81.2|103.5)  Länge 12.7 mm
+  Via   I=0.50 A  dT=1 K  (87.6|103.5) Bohrung 0.25 mm
+  Via   I=0.50 A  dT=1 K  (73.1|101.8) Bohrung 0.25 mm
+  Fläche J=0.50 A/mm  F.Cu  Füllgrad 0.81  (75.2|115.6)  dT=0 K (IPC-2221, 1 mm breiter Streifen, außen)
+  Fläche J=0.35 A/mm  F.Cu  Füllgrad 1.00  (86.0|108.0)  dT=0 K (IPC-2221, 1 mm breiter Streifen, außen)
+  Fläche J=0.30 A/mm  F.Cu  Füllgrad 1.00  (72.8|99.6)  dT=0 K (IPC-2221, 1 mm breiter Streifen, außen)
+===== 3V3_SYS (Bahnen/Vias/Fläche)
+  Vias im Netz 49  mit >= 1 A: 0
+  Bahn  I=0.02 A  dT=0 K (IPC-2221 außen)  F.Cu  w=0.15 mm  Mitte (58.1|20.8)  Länge 1.2 mm
+  Bahn  I=0.02 A  dT=0 K (IPC-2221 außen)  F.Cu  w=0.15 mm  Mitte (33.5|20.8)  Länge 1.2 mm
+  Bahn  I=0.02 A  dT=0 K (IPC-2221 außen)  F.Cu  w=0.15 mm  Mitte (8.9|20.8)  Länge 1.2 mm
+  Via   I=0.05 A  dT=0 K  (100.4|107.8) Bohrung 0.25 mm
+  Via   I=0.04 A  dT=0 K  (86.8|79.6) Bohrung 0.25 mm
+  Via   I=0.04 A  dT=0 K  (87.5|79.6) Bohrung 0.25 mm
+  Fläche J=0.18 A/mm  In2.Cu  Füllgrad 1.00  (84.4|48.8)  dT=1 K (IPC-2221, 1 mm breiter Streifen, innen)
+  Fläche J=0.13 A/mm  In2.Cu  Füllgrad 1.00  (85.2|58.0)  dT=0 K (IPC-2221, 1 mm breiter Streifen, innen)
+  Fläche J=0.11 A/mm  In2.Cu  Füllgrad 0.62  (86.4|53.6)  dT=0 K (IPC-2221, 1 mm breiter Streifen, innen)
+===== VCAP (Bahnen/Vias/Fläche)
+  Vias im Netz 1  mit >= 1 A: 1
+  Bahn  I=0.27 A  dT=1 K (IPC-2221 außen)  B.Cu  w=0.30 mm  Mitte (100.3|63.3)  Länge 6.0 mm
+  Bahn  I=0.27 A  dT=1 K (IPC-2221 außen)  F.Cu  w=0.30 mm  Mitte (96.6|61.9)  Länge 1.8 mm
+  Bahn  I=0.23 A  dT=0 K (IPC-2221 außen)  F.Cu  w=0.30 mm  Mitte (96.9|63.0)  Länge 0.7 mm
+  Via   I=1.25 A  dT=9 K  (97.1|63.4) Bohrung 0.25 mm
+  Fläche J=0.82 A/mm  B.Cu  Füllgrad 1.00  (97.6|63.2)  dT=1 K (IPC-2221, 1 mm breiter Streifen, außen)
+  Fläche J=0.81 A/mm  F.Cu  Füllgrad 1.00  (97.2|62.8)  dT=1 K (IPC-2221, 1 mm breiter Streifen, außen)
+  Fläche J=0.43 A/mm  B.Cu  Füllgrad 1.00  (101.6|62.4)  dT=0 K (IPC-2221, 1 mm breiter Streifen, außen)
+===== CAM1_VBUS (Bahnen/Vias/Fläche)
+  Vias im Netz 0  mit >= 1 A: 0
+  Bahn  I=0.11 A  dT=0 K (IPC-2221 außen)  F.Cu  w=0.30 mm  Mitte (3.4|7.3)  Länge 0.7 mm
+  Bahn  I=0.09 A  dT=0 K (IPC-2221 außen)  F.Cu  w=0.22 mm  Mitte (2.7|14.2)  Länge 0.8 mm
+  Bahn  I=0.09 A  dT=0 K (IPC-2221 außen)  F.Cu  w=0.22 mm  Mitte (2.9|13.5)  Länge 0.7 mm
+  Fläche J=0.36 A/mm  F.Cu  Füllgrad 1.00  (2.8|13.6)  dT=0 K (IPC-2221, 1 mm breiter Streifen, außen)
+  Fläche J=0.35 A/mm  F.Cu  Füllgrad 1.00  (3.2|7.2)  dT=0 K (IPC-2221, 1 mm breiter Streifen, außen)
+  Fläche J=0.00 A/mm  F.Cu  Füllgrad 0.50  (0.8|17.6)  dT=0 K (IPC-2221, 1 mm breiter Streifen, außen)
+===== CAM2_VBUS (Bahnen/Vias/Fläche)
+  Vias im Netz 0  mit >= 1 A: 0
+  Bahn  I=0.15 A  dT=0 K (IPC-2221 außen)  F.Cu  w=0.30 mm  Mitte (29.5|7.1)  Länge 2.6 mm
+  Bahn  I=0.13 A  dT=0 K (IPC-2221 außen)  F.Cu  w=0.30 mm  Mitte (27.7|13.7)  Länge 0.5 mm
+  Bahn  I=0.10 A  dT=0 K (IPC-2221 außen)  F.Cu  w=0.22 mm  Mitte (27.5|13.2)  Länge 0.6 mm
+  Fläche J=0.39 A/mm  F.Cu  Füllgrad 0.75  (27.2|13.6)  dT=0 K (IPC-2221, 1 mm breiter Streifen, außen)
+  Fläche J=0.34 A/mm  F.Cu  Füllgrad 1.00  (27.6|7.2)  dT=0 K (IPC-2221, 1 mm breiter Streifen, außen)
+  Fläche J=0.00 A/mm  F.Cu  Füllgrad 0.75  (25.6|18.8)  dT=0 K (IPC-2221, 1 mm breiter Streifen, außen)
+===== CAM3_VBUS (Bahnen/Vias/Fläche)
+  Vias im Netz 0  mit >= 1 A: 0
+  Bahn  I=0.12 A  dT=0 K (IPC-2221 außen)  F.Cu  w=0.30 mm  Mitte (52.5|7.3)  Länge 0.7 mm
+  Bahn  I=0.11 A  dT=0 K (IPC-2221 außen)  F.Cu  w=0.30 mm  Mitte (51.8|14.7)  Länge 1.4 mm
+  Bahn  I=0.10 A  dT=0 K (IPC-2221 außen)  F.Cu  w=0.30 mm  Mitte (52.3|10.9)  Länge 6.6 mm
+  Fläche J=0.37 A/mm  F.Cu  Füllgrad 1.00  (52.0|13.6)  dT=0 K (IPC-2221, 1 mm breiter Streifen, außen)
+  Fläche J=0.34 A/mm  F.Cu  Füllgrad 0.75  (53.2|7.2)  dT=0 K (IPC-2221, 1 mm breiter Streifen, außen)
+  Fläche J=0.00 A/mm  F.Cu  Füllgrad 1.00  (50.4|19.6)  dT=0 K (IPC-2221, 1 mm breiter Streifen, außen)
+===== 5V_SYS_KOAX (Bahnen/Vias/Fläche)
+  Vias im Netz 85  mit >= 1 A: 1
+  Bahn  I=0.07 A  dT=0 K (IPC-2221 außen)  F.Cu  w=0.50 mm  Mitte (38.8|118.1)  Länge 0.9 mm
+  Bahn  I=0.07 A  dT=0 K (IPC-2221 außen)  F.Cu  w=0.50 mm  Mitte (39.5|118.1)  Länge 0.9 mm
+  Bahn  I=0.07 A  dT=0 K (IPC-2221 außen)  F.Cu  w=0.70 mm  Mitte (40.1|117.7)  Länge 0.2 mm
+  Via   I=1.64 A  dT=17 K  (63.8|43.2) Bohrung 0.25 mm
+  Via   I=0.83 A  dT=4 K  (101.1|51.8) Bohrung 0.25 mm
+  Via   I=0.65 A  dT=2 K  (101.1|42.0) Bohrung 0.25 mm
+  Fläche J=1.04 A/mm  In2.Cu  Füllgrad 1.00  (84.4|81.6)  dT=29 K (IPC-2221, 1 mm breiter Streifen, innen)
+  Fläche J=0.80 A/mm  In2.Cu  Füllgrad 1.00  (92.8|81.2)  dT=16 K (IPC-2221, 1 mm breiter Streifen, innen)
+  Fläche J=0.80 A/mm  In2.Cu  Füllgrad 1.00  (67.2|72.8)  dT=16 K (IPC-2221, 1 mm breiter Streifen, innen)
+===== POC_VIN (Bahnen/Vias/Fläche)
+  Vias im Netz 0  mit >= 1 A: 0
+  Bahn  I=0.15 A  dT=0 K (IPC-2221 außen)  F.Cu  w=0.30 mm  Mitte (69.5|41.5)  Länge 2.3 mm
+  Bahn  I=0.00 A  dT=0 K (IPC-2221 außen)  F.Cu  w=0.30 mm  Mitte (70.4|42.7)  Länge 1.6 mm
+  Bahn  I=0.00 A  dT=0 K (IPC-2221 außen)  F.Cu  w=0.30 mm  Mitte (69.6|42.7)  Länge 0.1 mm
+  Fläche J=0.70 A/mm  F.Cu  Füllgrad 0.75  (68.4|41.2)  dT=1 K (IPC-2221, 1 mm breiter Streifen, außen)
+  Fläche J=0.00 A/mm  F.Cu  Füllgrad 0.50  (68.8|36.0)  dT=0 K (IPC-2221, 1 mm breiter Streifen, außen)
+  Fläche J=0.00 A/mm  F.Cu  Füllgrad 0.75  (72.0|43.6)  dT=0 K (IPC-2221, 1 mm breiter Streifen, außen)
+===== POC_12V (Bahnen/Vias/Fläche)
+  Vias im Netz 3  mit >= 1 A: 0
+  Bahn  I=0.20 A  dT=0 K (IPC-2221 außen)  F.Cu  w=0.30 mm  Mitte (47.2|42.8)  Länge 2.2 mm
+  Bahn  I=0.17 A  dT=0 K (IPC-2221 außen)  F.Cu  w=0.30 mm  Mitte (46.4|37.7)  Länge 0.8 mm
+  Bahn  I=0.17 A  dT=0 K (IPC-2221 außen)  F.Cu  w=0.30 mm  Mitte (46.8|41.3)  Länge 1.0 mm
+  Via   I=0.19 A  dT=0 K  (46.0|36.7) Bohrung 0.25 mm
+  Via   I=0.19 A  dT=0 K  (49.5|36.3) Bohrung 0.25 mm
+  Via   I=0.00 A  dT=0 K  (43.2|38.0) Bohrung 0.25 mm
+  Fläche J=0.58 A/mm  F.Cu  Füllgrad 1.00  (46.8|40.4)  dT=0 K (IPC-2221, 1 mm breiter Streifen, außen)
+  Fläche J=0.33 A/mm  F.Cu  Füllgrad 0.75  (42.8|35.2)  dT=0 K (IPC-2221, 1 mm breiter Streifen, außen)
+  Fläche J=0.25 A/mm  F.Cu  Füllgrad 1.00  (47.2|44.4)  dT=0 K (IPC-2221, 1 mm breiter Streifen, außen)
+===== GND (Bahnen/Vias/Fläche)
+  Vias im Netz 963  mit >= 1 A: 0
+  Bahn  I=0.01 A  dT=0 K (IPC-2221 außen)  F.Cu  w=0.20 mm  Mitte (24.2|78.3)  Länge 0.6 mm
+  Bahn  I=0.01 A  dT=0 K (IPC-2221 außen)  F.Cu  w=0.20 mm  Mitte (24.4|78.9)  Länge 0.9 mm
+  Bahn  I=0.00 A  dT=0 K (IPC-2221 außen)  F.Cu  w=0.20 mm  Mitte (105.2|18.3)  Länge 1.6 mm
+  Via   I=0.89 A  dT=4 K  (87.1|55.2) Bohrung 0.25 mm
+  Via   I=0.87 A  dT=4 K  (88.7|56.2) Bohrung 0.25 mm
+  Via   I=0.85 A  dT=4 K  (86.6|56.2) Bohrung 0.25 mm
+  Fläche J=0.50 A/mm  F.Cu  Füllgrad 1.00  (90.4|56.0)  dT=0 K (IPC-2221, 1 mm breiter Streifen, außen)
+  Fläche J=0.39 A/mm  F.Cu  Füllgrad 1.00  (87.2|65.6)  dT=0 K (IPC-2221, 1 mm breiter Streifen, außen)
+  Fläche J=0.38 A/mm  F.Cu  Füllgrad 0.81  (67.2|96.8)  dT=0 K (IPC-2221, 1 mm breiter Streifen, außen)

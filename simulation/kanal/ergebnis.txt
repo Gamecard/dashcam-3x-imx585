@@ -1,0 +1,27 @@
+== USB-C: Strecke ohne Kabel
+    1.28 dB  Leiterbahnen Hauptplatine J13 -> MAX96724, 80 mm
+    0.18 dB  Leiterbahnen Kameraplatine J1 -> MAX96717, 11 mm
+    0.20 dB  Vias (4 Lagenwechsel)
+    3.00 dB  Umschalter HD3SS3212 × 3 (U26, U29, Kamera U5)
+    0.30 dB  Koppel-C × 3
+    0.52 dB  ESD-Dioden: TPD4E05U06 0,5 pF (0,24 dB) + Kamera 0,4 pF (0,15–0,28 dB)
+    1.00 dB  USB-C-Steckverbindungen × 2 (gesteckt), ANNAHME 0,5 dB je
+    0.30 dB  Fehlanpassung Platine 113 Ω / Kabel 90 Ω / Chip 100 Ω, ANNAHME
+    6.78 dB  Summe -> für das Kabel bleiben 14.2 dB von 21.0 dB
+   Kabel gutes USB-C-3.x-Kabel, 28 AWG (wie STP AWG26 1,8 dB/m), ANNAHME 2,0: max.  7.1 m kalt,  5.9 m heiß/gealtert; 2 m: Reserve +9.4 dB, 5 m: Reserve +2.2 dB
+   Kabel übliches USB-C-3.x-Kabel 30–32 AWG, ANNAHME 2,8: max.  5.1 m kalt,  4.2 m heiß/gealtert; 2 m: Reserve +7.5 dB, 5 m: Reserve -2.6 dB
+   Kabel Kabel an der USB-3.0-Grenzkurve (−7,5 dB bei 2,5 GHz für 2 m), ca. 4,0: max.  3.6 m kalt,  3.0 m heiß/gealtert; 2 m: Reserve +4.6 dB, 5 m: Reserve -9.8 dB
+== Koax: Strecke ohne Kabel
+    1.52 dB  Leiterbahnen Hauptplatine J16 -> MAX96724, 95 mm
+    0.32 dB  Leiterbahnen Kameraplatine J4 -> MAX96717, 20 mm
+    0.10 dB  Vias (2 Lagenwechsel)
+    1.00 dB  PoC-Drosseln an beiden Enden (Streukapazität), ANNAHME 0,5 dB je
+    2.00 dB  Umschalter HD3SS3212 × 2 (U29, Kamera U5)
+    0.30 dB  Koppel-C × 3
+    0.52 dB  ESD-Dioden 0,24 + 0,28 dB
+    0.30 dB  FAKRA-Steckverbindungen × 2, ANNAHME 0,15 dB je
+    6.06 dB  Summe -> für das Kabel bleiben 14.9 dB von 21.0 dB
+   Kabel LEONI Dacar 302-4 (Datenblatt 88,1 dB/100 m bei 3 GHz): max. 17.0 m kalt, 14.1 m heiß/gealtert; 2 m: Reserve +12.8 dB, 5 m: Reserve +9.7 dB
+   Kabel RG174 (Datenblätter 1,4–2,0 dB/m bei 3 GHz), 2,0: max.  7.5 m kalt,  6.2 m heiß/gealtert; 2 m: Reserve +10.1 dB, 5 m: Reserve +2.9 dB
+
+Rückfalloption 3 Gbit/s: Grenze 19,5 dB bei 1,5 GHz (Datenblatt), Verluste dort ca. 0,7×; Nutzrate ca. 2,6 Gbit/s -> 4K25 RAW10 (2,41 Gbit/s mit Aufschlag) passt, 4K30 (2,89) nicht.

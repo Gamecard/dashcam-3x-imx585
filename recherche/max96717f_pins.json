@@ -1,0 +1,167 @@
+{
+ "1": [
+  "PWDNB",
+  "Eingang",
+  "Power-Down aktiv-low, intern 1 MOhm nach GND; low = Power-Down"
+ ],
+ "2": [
+  "MFP0",
+  "I/O",
+  "GPIO0 (Default Hi-Z, 1 MOhm PD) / SPI-SCLK / VTG0"
+ ],
+ "3": [
+  "MFP1/CFG0",
+  "I/O",
+  "CFG0-Strap (Teiler VDDIO/GND, Tab.10: I2C/UART, RoR/Xtal, Adresse); danach GPO1 / SS1 / BNE / VTG1"
+ ],
+ "4": [
+  "MFP2/CFG1",
+  "I/O",
+  "CFG1-Strap (Tab.11: STP/Coax, 3 Gbps, Tunnel/Pixel); danach GPO2 / RCLKOUT(Alt) / DPLL_OUT(Alt) / VTG2"
+ ],
+ "5": [
+  "MFP9",
+  "I/O",
+  "Haupt-I2C SDA bzw. UART RX (CFG0), 40k Pullup VDDIO / ODO9_GPI9 / SDA2_RX2 (Pass-Through)"
+ ],
+ "6": [
+  "MFP10",
+  "I/O",
+  "Haupt-I2C SCL bzw. UART TX (CFG0), 40k Pullup VDDIO / ODO10_GPI10 / SCL2_TX2 (Pass-Through)"
+ ],
+ "7": [
+  "VREF",
+  "Analog",
+  "Optionale externe ADC-Referenz 1,25 V; offen lassen wenn ungenutzt"
+ ],
+ "8": [
+  "X1/OSC",
+  "Analog/Eingang",
+  "Quarz-/Oszillatoreingang 25 MHz +-200 ppm; offen bei Reference-over-Reverse"
+ ],
+ "9": [
+  "X2",
+  "Analog",
+  "Quarz-Ausgang; offen bei RoR oder externem Oszillator"
+ ],
+ "10": [
+  "XRES",
+  "Analog",
+  "402 Ohm +-1% nach GND (EP), eichen SIO-Treiberhub"
+ ],
+ "11": [
+  "VDD18",
+  "Versorgung",
+  "1,8 V Analogversorgung (1,7-1,9 V)"
+ ],
+ "12": [
+  "SIOP",
+  "Hochgeschw. I/O",
+  "GMSL2 nichtinvertiert (Coax: Signalleiter; STP: P-Ader), 0,1 uF in Reihe"
+ ],
+ "13": [
+  "SION",
+  "Hochgeschw. I/O",
+  "GMSL2 invertiert (STP: N-Ader; Coax: 49,9 Ohm + 0,1 uF nach GND)"
+ ],
+ "14": [
+  "CAP_VDD",
+  "Versorgung (Stuetz)",
+  "Stuetzkondensator 1-V-Kern (interner LDO aus VDD): 0,1 uF + 10 uF, nicht extern speisen"
+ ],
+ "15": [
+  "VDD",
+  "Versorgung",
+  "Digitalkern-Versorgung 0,95-1,26 V (Pindoku: 1,0-1,2 V)"
+ ],
+ "16": [
+  "VDDIO",
+  "Versorgung",
+  "I/O-Versorgung 1,7-3,6 V"
+ ],
+ "17": [
+  "MFP3",
+  "I/O",
+  "GPIO3 / ADC0 / LOCK / ERRB / VTG3"
+ ],
+ "18": [
+  "MFP4",
+  "I/O",
+  "GPIO4 / RCLKOUT (25/12,5/6,25 MHz) / DPLL_OUT (1-75 MHz) / SS2 / RO / VTG4"
+ ],
+ "19": [
+  "D2P",
+  "CSI-2 Eingang",
+  "Datenlane 2 P (offen wenn ungenutzt)"
+ ],
+ "20": [
+  "D2N",
+  "CSI-2 Eingang",
+  "Datenlane 2 N (offen wenn ungenutzt)"
+ ],
+ "21": [
+  "MFP5",
+  "I/O",
+  "ODO5_GPI5 (Open-Drain-Ausgang oder Eingang) / ADC1 / LMN0 (Leitungsfehler)"
+ ],
+ "22": [
+  "MFP6",
+  "I/O",
+  "ODO6_GPI6 / ADC2 / LMN1 (Leitungsfehler)"
+ ],
+ "23": [
+  "D3P",
+  "CSI-2 Eingang",
+  "Datenlane 3 P (offen wenn ungenutzt)"
+ ],
+ "24": [
+  "D3N",
+  "CSI-2 Eingang",
+  "Datenlane 3 N (offen wenn ungenutzt)"
+ ],
+ "25": [
+  "D0P",
+  "CSI-2 Eingang",
+  "Datenlane 0 P"
+ ],
+ "26": [
+  "D0N",
+  "CSI-2 Eingang",
+  "Datenlane 0 N"
+ ],
+ "27": [
+  "CKP",
+  "CSI-2 Eingang",
+  "Clock-Lane P"
+ ],
+ "28": [
+  "CKN",
+  "CSI-2 Eingang",
+  "Clock-Lane N"
+ ],
+ "29": [
+  "D1P",
+  "CSI-2 Eingang",
+  "Datenlane 1 P"
+ ],
+ "30": [
+  "D1N",
+  "CSI-2 Eingang",
+  "Datenlane 1 N"
+ ],
+ "31": [
+  "MFP7",
+  "I/O",
+  "GPI7 (Default) / GPIO7 / SPI-MOSI / SDA1/RX1 (Pass-Through) / LOCK(Alt) / VTG7"
+ ],
+ "32": [
+  "MFP8",
+  "I/O",
+  "GPIO8 (Default Ausgang high, 40k Pullup) / MS / SPI-MISO / SCL1/TX1 (Pass-Through) / ERRB(Alt) / VTG8"
+ ],
+ "EP": [
+  "EP",
+  "Masse",
+  "Exposed Pad = GND, per Via-Feld an Masselage, auch thermisch"
+ ]
+}

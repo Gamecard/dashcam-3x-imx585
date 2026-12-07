@@ -1,0 +1,14 @@
+# Zwischenstände eines Neubaus (bauen.sh, kette.sh); die Fertigungsdaten in ausgabe/ gehören ins Repository
+pcb/*/zwischen/
+pcb/*/zwischen_kette_*.log
+__pycache__/
+*.kicad_prl
+*-backups/
+fp-info-cache
+# Zwischendateien der Simulationen
+simulation/**/*.pkl
+simulation/**/*.npz
+# Rohläufe des Prüfwerkzeugs kicad-happy
+simulation/kicad_happy/
+# Router-Programm (Freerouting) – selbst laden, Pfad in FREEROUTING_JAR
+freerouting-*.jar

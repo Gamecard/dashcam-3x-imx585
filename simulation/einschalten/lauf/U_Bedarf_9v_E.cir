@@ -1,0 +1,143 @@
+* U_Bedarf_9v_E
+.options method=gear reltol=1e-2 trtol=10 abstol=1e-9 vntol=1e-5 itl4=200 gmin=1e-10
+* ---- Kondensator mit DC-Bias-Abschlag C0/(1+(V/vk)^2)
+.subckt cb n C0=1u vk=10
+C1 n 0 q = '{C0}*{vk}*atan(v(n)/{vk})'
+.ends
+* ---- Buck (gemittelt): UVLO, EN, Soft-Start, Tastgradgrenze, Stromgrenze, Regelbandbreite fc, Wirkungsgrad
+.subckt buck vin vout en io vset=5 tss=3.2m ilim=3.6 rd=0.16 dmax=0.98 eta=0.92 uvr=3.7 uvf=3.4 cout=50u fc=40k iq=1m
+BS  ls 0 I = -1n*1e5*( ((v(vin)>{uvr} && v(en)>1.21)?1:0)*(1-v(ls)) - ((v(vin)<{uvf} || v(en)<1.1)?1:0)*v(ls) )
+Cls ls 0 1n
+BSS ss 0 I = -1u*( v(ls)>0.5 ? (v(ss)<{vset}+0.4 ? {vset}/{tss} : 0) : -1e5*v(ss) )
+Css ss 0 1u
+Bvt vt 0 V = min(min(v(ss),{vset}), {dmax}*v(vin)-v(iof)*{rd}) - v(vout)
+Bii ii 0 I = -1u*( v(ls)>0.5 ? ( ((v(io)>={ilim} && v(vt)>0) || (v(io)<=0 && v(vt)<0)) ? 0 : 6.2832*{fc}*{cout}*6.2832*4k*v(vt) ) : -1e5*v(ii) )
+Cii ii 0 1u
+Bio io 0 V = v(ls)>0.5 ? max(0,min({ilim}, 6.2832*{fc}*{cout}*v(vt) + v(ii))) : 0
+Rio io iof 1k
+Cio iof 0 1n
+Bo  0 vout I = v(io)
+Bi  vin 0 I = v(ls)>0.5 ? ({iq} + v(vout)*v(io)/({eta}*max(v(vin),2))) : 0
+.ends
+* ---- MAX38888 Superkondensator-Backup (gemittelt): Backup-Regelung auf VBK, Mittelstromgrenze an der Kondensatorseite,
+*      Preserve-Abschaltung (Latch), Laden mit festem Mittelstrom bis VCMAX. Kondensator mit ESR.
+.subckt puf sys cap csv=10 esr=0.09 ilim=2.0 ichg=0.4 eta=0.9 cap0=0.0
+Csc cs 0 {csv} ic={cap0}
+Resr cs cap {esr}
+Cp cap 0 22u
+BPR pr 0 I = -1n*1e5*( ((v(cap)<1.4316)?1:0)*(1-v(pr)) - ((v(cap)>1.5069)?1:0)*v(pr) )
+Cpr pr 0 1n
+Bio io 0 V = (1-v(pr))*min(max(0,30*(4.0772-v(sys))), 1 > 0.5 ? pwl(v(cap), 0,0, 1.2,0, 1.5,0.10, 2.0,0.45, 2.5,0.83, 2.7,0.98, 4,1.5) : {eta}*{ilim}*max(v(cap),0.3)/max(v(sys),2))
+Rio io iof 1k
+Cio iof 0 1n
+Bout sys 0 I = -v(iof)
+Bcp  cap 0 I = v(iof)*max(v(sys),2)/({eta}*max(v(cap),0.3)) - (v(sys)>4.5664 ? {ichg}*min(1,max(0,(3.1092-v(cs))/0.03)) : 0)
+Bchs sys 0 I = (v(sys)>4.5664 ? v(cap)*{ichg}*min(1,max(0,(3.1092-v(cs))/0.03))/({eta}*max(v(sys),3)) : 0)
+.ends
+* ---- Quelle: Bordnetz + Kabelbaum + Sicherung
+Vq q 0 PWL(0 0 0.002 0 0.003 9 2 9)
+Rs q q1 0.08
+Lc q1 q2 3e-06
+Rd q2 q3 10m
+Vi q3 kl 0
+Cn kl 0 100n
+* ---- D2 SMBJ100A + D9 SMBJ20A am Eingang (unsymmetrisch, stückweise Vbr + Rd)
+Btin kl 0 I = (v(kl)>112.0) ? (v(kl)-112.0)/10.5 : ((v(kl)<-23.2) ? (v(kl)+23.2)/0.43 : 0)
+* ---- U2 LTC4368-1 + Q1/Q7 Rücken an Rücken: OV/UV schaltet in µs ab, Wiedereinschalten erst nach 32 ms gültigem Fenster;
+*      eingeschaltet leitet der Schalter in beide Richtungen (Rückstromschwelle der -1: 14–19 A, hier nicht nachgebildet)
+Bflt flt 0 V = ((v(kl)>40.0) || (v(kl)<4.0)) ? 1 : 0
+Ctm tm 0 1u IC=0
+Btm 0 tm I = (v(flt)>0.5) ? -v(tm)*0.1 : ((v(tm)<1.2) ? 1e-6/0.032 : 0)
+*      Gate-Anstieg 35 µA in ca. 7 nF -> Einschalten weich über einige ms (hier Leitwert-Rampe über 6,4 ms, kubisch)
+Bq kl vsch I = (v(flt)<0.5) ? (v(kl)-v(vsch))/0.024*pwr(min(1,max(0,(v(tm)-1)/0.2)),3) : 0
+* ---- TVS D1 SMBJ40A (stückweise: Vbr + Rd) und Sammelkondensatoren C3/C10/C11 4,7 µF 100 V X7S 1210
+Btvs vsch 0 I = (v(vsch)>44.4) ? (v(vsch)-44.4)/1.66 : 0
+Xcin vsch cb C0=14.1u vk=25
+Xcin2 vsch cb C0=0.4u vk=60
+Rhy vsch hy 0.04
+Chy hy 0 4.4e-05
+* ---- U3 LM2936 / Wachhalter: Dauerverbrauch am Eingang (ANNAHME)
+Bao vsch 0 I = 0.005*min(1,max(0,v(vsch)/2))
+* ---- U4 LT8645S -> 5V_SYS
+Ven5 en5 0 3.3
+Xu4 vsch v5 en5 io5 buck vset=4.8578 tss=0.005 ilim=15.0 rd=0.06 dmax=0.99 eta=0.93 uvr=4.619 uvf=4.413 cout=88u fc=60k iq=0.1m
+Xc16 v5 cb C0=88u vk=8
+Xcs v5 cb C0=100u vk=8
+* ---- U5 MAX38888 + C23 Superkondensator
+Xu5 v5 cap puf csv=25.0 esr=0.03
+* ---- U6 TPS62933 -> 3V3_M2 (EN offen = immer ein), SSD
+Xu6 v5 vm2 en5 io2 buck vset=3.3067 tss=0.0031999999999999997 ilim=3.6 rd=0.16 dmax=0.98 eta=0.92 uvr=3.7 uvf=3.4 cout=66u fc=50k
+Xc34 vm2 cb C0=66u vk=10
+Cssd vm2 0 30u
+Bssd vm2 0 I = (0.3 + 2.5*min(1,max(0,(time-0.6)/50u))*min(1,max(0,(0.62-time)/50u)))*min(1,max(0,(v(vm2)-2.7)/0.2))
+* ---- U8 TLV62569 -> 3V3_SYS (EN an 5V_SYS)
+Xu8 v5 v33 v5 io3 buck vset=3.3200 tss=0.8m ilim=2.5 rd=0.2 dmax=0.98 eta=0.90 uvr=2.5 uvf=2.2 cout=20u fc=50k iq=0.05m
+Xc40 v33 cb C0=20u vk=4.2
+Bs33 v33 0 I = 0.25*min(1,max(0,v(v33)/2.5))
+* ---- U31 1V0_GMSL / U32 1V8_GMSL (EN an 5V_SYS), MAX96724 ab t_gm aktiv
+Xu31 v5 v10 v5 io10 buck vset=1.0000 tss=0.8m ilim=2.5 rd=0.2 dmax=0.98 eta=0.88 uvr=2.5 uvf=2.2 cout=20u fc=50k iq=0.05m
+Xc150 v10 cb C0=20u vk=4.2
+Bg10 v10 0 I = (0.1 + 0.65*min(1,max(0,(time-0.3)/50u)))*min(1,max(0,v(v10)/0.8))
+Xu32 v5 v18 v5 io18 buck vset=1.8000 tss=0.8m ilim=2.5 rd=0.2 dmax=0.98 eta=0.90 uvr=2.5 uvf=2.2 cout=20u fc=50k iq=0.05m
+Xc153 v18 cb C0=20u vk=4.2
+Bg18 v18 0 I = (0.05 + 0.28*min(1,max(0,(time-0.3)/50u)))*min(1,max(0,v(v18)/1.5))
+* ---- U7 TLV62569 -> 3V3_WLAN (EN = WLAN_PWREN vom CM5), M.2-E-Karte
+Bwen wen 0 V = time>0.55 ? 3.3 : 0
+Xu7 v5 vwl wen io7 buck vset=3.3200 tss=0.8m ilim=2.5 rd=0.2 dmax=0.98 eta=0.90 uvr=2.5 uvf=2.2 cout=20u fc=50k iq=0.05m
+Xc37 vwl cb C0=20u vk=4.2
+Bwl vwl 0 I = (0.35 + 1.0*min(1,max(0,(time-0.6)/50u))*min(1,max(0,(0.64-time)/50u)))*min(1,max(0,v(vwl)/2.5))*min(1,max(0,(time-0.552)/50u))
+* ---- Lüfter (J9, direkt an 5V_SYS, nicht schaltbar)
+Bfan v5 0 I = 0.25*min(1,max(0,v(v5)-1))
+* ---- CM5 (Konstantleistung, Start-Latch; Abschaltung unter 3,3 V = Brown-out)
+Bmo mo 0 I = -1n*1e5*( ((time>0.25 && v(v5)>4.0)?1:0)*(1-v(mo)) - (v(v5)<3.3?1:0)*v(mo) )
+Cmo mo 0 1n
+Bpm v5 0 I = (v(mo)>0.5 ? ( 3.0 + (8.0-3.0)*min(1,max(0,(time-0.5)/50u)) + (12.5-8.0)*min(1,max(0,(time-0.6)/50u))*min(1,max(0,(0.65-time)/50u)) )/max(v(v5),2) : 0)*min(1,max(0,v(v5)-1))
+
+* ---- Kamera 1: TPS2051C (Ron 0,09 Ω, Grenze 1.0 A, Anstieg 0,5 ms), Kabel, Kamera = Konstantleistung + Eingangs-C
+Ven1 enc1 0 PWL(0 0 0.4 0 0.4005 1)
+Bsw1 v5 cv1 I = v(enc1)*1.0*tanh(max(0,v(v5)-v(cv1))/0.09/1.0)
+Xcv1 cv1 cb C0=10u vk=4.2
+Rcab1 cv1 cn1 0.35
+Xcc1 cn1 cb C0=24u vk=4.2
+Bcam1 cn1 0 I = 2.0/max(v(cn1),1.0)*min(1,max(0,(time-0.402)/200u))*min(1,max(0,(v(cn1)-2.8)/0.4))
+Rlc1 cn1 0 10Meg
+
+* ---- Kamera 2: TPS2051C (Ron 0,09 Ω, Grenze 1.0 A, Anstieg 0,5 ms), Kabel, Kamera = Konstantleistung + Eingangs-C
+Ven2 enc2 0 PWL(0 0 0.45 0 0.4505 1)
+Bsw2 v5 cv2 I = v(enc2)*1.0*tanh(max(0,v(v5)-v(cv2))/0.09/1.0)
+Xcv2 cv2 cb C0=10u vk=4.2
+Rcab2 cv2 cn2 0.35
+Xcc2 cn2 cb C0=24u vk=4.2
+Bcam2 cn2 0 I = 2.0/max(v(cn2),1.0)*min(1,max(0,(time-0.452)/200u))*min(1,max(0,(v(cn2)-2.8)/0.4))
+Rlc2 cn2 0 10Meg
+
+* ---- Kamera 3: TPS2051C (Ron 0,09 Ω, Grenze 1.0 A, Anstieg 0,5 ms), Kabel, Kamera = Konstantleistung + Eingangs-C
+Ven3 enc3 0 PWL(0 0 0.5 0 0.5005 1)
+Bsw3 v5 cv3 I = v(enc3)*1.0*tanh(max(0,v(v5)-v(cv3))/0.09/1.0)
+Xcv3 cv3 cb C0=10u vk=4.2
+Rcab3 cv3 cn3 0.8
+Xcc3 cn3 cb C0=24u vk=4.2
+Bcam3 cn3 0 I = 2.0/max(v(cn3),1.0)*min(1,max(0,(time-0.502)/200u))*min(1,max(0,(v(cn3)-2.8)/0.4))
+Rlc3 cn3 0 10Meg
+
+
+.ic v(xu5.cs)=0.0
+Rl1 kl 0 1Meg
+Rl2 vsch 0 1Meg
+Rl3 v5 0 1Meg
+Rl4 v33 0 1Meg
+Rl5 vm2 0 1Meg
+Rl6 q2 0 10Meg
+Rl7 q1 0 10Meg
+Rl8 cap 0 10Meg
+Rl9 v10 0 1Meg
+Rl10 v18 0 1Meg
+Rl11 vwl 0 1Meg
+.tran 1e-05 0.8 0 5e-06 uic
+.control
+run
+
+set wr_vecnames
+wrdata U_Bedarf_9v_E.dat v(kl) v(vsch) v(tm) v(v5) v(v33) v(vm2) v(v10) v(v18) v(vwl) v(cv1) v(cv2) v(cv3) v(cn1) v(cn3) v(xu5.cs) v(cap) v(mo) i(Vi) v(io5) v(xu5.iof) v(xu5.pr)
+.endc
+.end

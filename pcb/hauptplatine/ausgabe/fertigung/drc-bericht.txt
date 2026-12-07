@@ -1,0 +1,40 @@
+** Drc report for dashcam-haupt.kicad_pcb **
+** Created on 2026-12-07T21:24:41 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 7 DRC violations **
+[lib_footprint_mismatch]: Footprint "SW_Push_1P1T_XKB_TS-1187A" stimmt nicht mit Kopie in Bibliothek "dashcam_haupt" überein.
+    Local override; warning
+    @(66.1000 mm, 123.2000 mm): Footprint SW2
+[lib_footprint_mismatch]: Footprint "R_0402_1005Metric" stimmt nicht mit Kopie in Bibliothek "Resistor_SMD" überein.
+    Local override; warning
+    @(126.3000 mm, 114.9000 mm): Footprint R31
+[lib_footprint_mismatch]: Footprint "SW_Push_1P1T_XKB_TS-1187A" stimmt nicht mit Kopie in Bibliothek "dashcam_haupt" überein.
+    Local override; warning
+    @(60.4000 mm, 123.2000 mm): Footprint SW1
+[lib_footprint_mismatch]: Footprint "C_0402_1005Metric" stimmt nicht mit Kopie in Bibliothek "Capacitor_SMD" überein.
+    Local override; warning
+    @(70.3000 mm, 105.8000 mm): Footprint C190
+[lib_footprint_mismatch]: Footprint "Jack_3.5mm_KoreanHropartsElec_PJ-327F-5A_Horizontal" stimmt nicht mit Kopie in Bibliothek "dashcam_haupt" überein.
+    Local override; warning
+    @(149.0000 mm, 58.0000 mm): Footprint J8
+[lib_footprint_mismatch]: Footprint "SW_Push_1P1T_XKB_TS-1187A" stimmt nicht mit Kopie in Bibliothek "dashcam_haupt" überein.
+    Local override; warning
+    @(71.8000 mm, 123.2000 mm): Footprint SW3
+[lib_footprint_mismatch]: Footprint "CP_Radial_D16.0mm_P7.50mm" stimmt nicht mit Kopie in Bibliothek "Capacitor_THT" überein.
+    Local override; warning
+    @(153.5000 mm, 113.5000 mm): Footprint C23
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - PTH inside courtyard
+    - NPTH inside courtyard
+
+** End of Report **

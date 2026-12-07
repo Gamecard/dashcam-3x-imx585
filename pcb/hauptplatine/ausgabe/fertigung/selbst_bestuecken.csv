@@ -1,0 +1,4 @@
+Designator,Wert,Footprint,Bestückung,LCSC,MPN,Hersteller
+C23,"25F 2,7V",CP_Radial_D16.0mm_P7.50mm,Hand (THT),,,
+J1,Micro-Fit 4,Molex_Micro-Fit_3.0_43650-0400_1x04_P3.00mm_Horizontal,THT (JLC oder Hand),C277684,43650-0400,Molex
+J9,Lüfter 4-pol.,Molex_KK-254_AE-6410-04A_1x04_P2.54mm_Vertical,THT (JLC oder Hand),C240840,47053-1000,Molex

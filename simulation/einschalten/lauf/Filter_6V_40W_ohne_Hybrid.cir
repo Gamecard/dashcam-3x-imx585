@@ -1,0 +1,41 @@
+* Filter_6V_40W_ohne_Hybrid
+Vq q 0 PWL(0 6 1 6)
+Rs q q1 0.08
+Lc q1 kl 3e-06 IC=3.3333
+C2 kl 0 100n IC=5.6533
+* D2 (SMBJ100A) + D9 (SMBJ20A) gegeneinander: positiv Vbr(D2) + 1 V, negativ Vbr(D9) + 1 V
+Btv kl 0 I = (v(kl)>112.0) ? (v(kl)-112.0)/10.5 : ((v(kl)<-26.725) ? (v(kl)+26.725)/0.43 : 0)
+* Schalter + Messwiderstand; Strom positiv von KL30 nach VIN_SCHUTZ
+Bq kl sn I = (v(kl)-v(sn))/0.021*pwr(min(1,max(0,(v(tm)-1)/0.2)),3)*min(1,max(0,(1-v(za))*20))*min(1,max(0,(1-v(zb))*20))
+Vis sn sm 0
+Rsh sm vs 0.003
+* Fehler mit Laufzeit: Zeitglied läuft, solange die Bedingung anliegt, und schaltet nach t_uv bzw. t_oc ab
+Cza za 0 1n IC=0
+Bfa fa 0 V = 0*min(1, max(0,(v(kl)-40)/0.1) + max(0,(4-v(kl))/0.1))
+Bza 0 za I = v(fa)*1e-9/2.7e-06*min(1,max(0,(1.5-v(za))/0.05)) - (1-v(fa))*v(za)*1e-2
+Czb zb 0 1n IC=0
+Bfb fb 0 V = 0*min(1, max(0,(i(Vis)-13.333333333333334)/0.2) + max(0,(-14.0-i(Vis))/0.2))
+Bzb 0 zb I = v(fb)*1e-9/8e-06*min(1,max(0,(1.5-v(zb))/0.05)) - (1-v(fb))*v(zb)*1e-2
+Baus aus 0 V = ((v(za)>1) || (v(zb)>1) || (v(tm)<0.99)) ? 1 : 0
+Ctm tm 0 1u IC=1.25
+Btm 0 tm I = ((v(za)>1) || (v(zb)>1)) ? -v(tm)*2 : 1e-6/0.032*min(1,max(0,(1.25-v(tm))/0.02))
+* VIN_SCHUTZ
+Cker vs 0 1.43e-05 IC=5.6533
+Bpl pl 0 V = 40.0*((time>0.001) ? 1.0 : 0.5)/max(v(vs),2.0)
+Rpl pl il 1k
+Cpl il 0 3.979e-09 IC=3.3333
+Bl vs 0 I = v(il)
+Bd1 vs 0 I = (v(vs)>44.4) ? (v(vs)-44.4)/1.66 : ((v(vs)<-0.75) ? (v(vs)+0.75)/0.03 : 0)
+* VIN-Pin: R5, D7 SMBJ58CA (Vbr 64,4 V, Rd 3,5 Ω), Pin-Strom
+R5 kl pin 470.0
+Cpin pin 0 150p IC=5.6533
+Bpin pin 0 I = (v(pin)>0) ? v(pin)/400k : v(pin)/16k
+Bd7 pin 0 I = (abs(v(pin))>64.4) ? sgn(v(pin))*(abs(v(pin))-64.4)/3.5 : 0
+.options method=gear reltol=1e-4 abstol=1e-9
+.tran 2e-07 0.005 0 2e-07 uic
+.control
+run
+set wr_vecnames
+wrdata Filter_6V_40W_ohne_Hybrid.dat v(kl) v(vs) v(pin) i(Vis) v(aus)
+.endc
+.end

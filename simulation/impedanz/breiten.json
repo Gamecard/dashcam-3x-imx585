@@ -1,0 +1,10 @@
+{
+ "MIPI-CSI / GMSL2 (Platine) 100 Ω @ Mittenabstand 0.45": 0.246,
+ "GMSL2 im USB-C-Kabel ~90 Ω @ Mittenabstand 0.45": 0.285,
+ "USB 90 Ω @ Mittenabstand 0.45": 0.285,
+ "PCIe 85 Ω @ Mittenabstand 0.45": 0.304,
+ "MIPI-CSI / GMSL2 (Platine) 100 Ω @ Mittenabstand 0.5": 0.264,
+ "GMSL2 im USB-C-Kabel ~90 Ω @ Mittenabstand 0.5": 0.307,
+ "USB 90 Ω @ Mittenabstand 0.5": 0.307,
+ "PCIe 85 Ω @ Mittenabstand 0.5": 0.329
+}

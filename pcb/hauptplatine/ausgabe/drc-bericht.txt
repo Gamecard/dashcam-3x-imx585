@@ -1,0 +1,69 @@
+** Drc report for dashcam-haupt.kicad_pcb **
+** Created on 2026-12-07T18:44:58 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 9 DRC violations **
+[silk_overlap]: Bestückungsdruck-Freiraum (Einschränkungen aus Platinenkonfiguration zum Bestückungsdruck Freiraum 0,1500 mm; tatsächlich 0,0500 mm)
+    Rule: Einschränkungen aus Platinenkonfiguration zum Bestückungsdruck; error
+    @(152.2500 mm, 64.1500 mm): Abschnitt von J8 auf F.Silkscreen
+    @(146.3500 mm, 64.5900 mm): Polygon von D8 auf F.Silkscreen
+[clearance]: Freiraum-Verstoß (Netzklasse "Default" Freiraum 0,1500 mm; tatsächlich 0,1492 mm)
+    Rule: Netzklasse "Default"; error
+    @(158.8200 mm, 71.9000 mm): Pad 1 [ES_ADCVREF] von C79 auf F.Cu
+    @(158.9307 mm, 72.4042 mm): Leiterbahn [AUDIO_3V3] auf F.Cu, Länge 0.2448 mm
+[clearance]: Freiraum-Verstoß (Netzklasse "Default" Freiraum 0,1500 mm; tatsächlich 0,1492 mm)
+    Rule: Netzklasse "Default"; error
+    @(158.8676 mm, 72.4673 mm): Leiterbahn [AUDIO_3V3] auf F.Cu, Länge 0.0892 mm
+    @(158.8200 mm, 71.9000 mm): Pad 1 [ES_ADCVREF] von C79 auf F.Cu
+[lib_footprint_mismatch]: Footprint "SW_Push_1P1T_XKB_TS-1187A" stimmt nicht mit Kopie in Bibliothek "dashcam_haupt" überein.
+    Local override; warning
+    @(66.1000 mm, 123.2000 mm): Footprint SW2
+[lib_footprint_mismatch]: Footprint "R_0402_1005Metric" stimmt nicht mit Kopie in Bibliothek "Resistor_SMD" überein.
+    Local override; warning
+    @(126.3000 mm, 114.9000 mm): Footprint R31
+[lib_footprint_mismatch]: Footprint "SW_Push_1P1T_XKB_TS-1187A" stimmt nicht mit Kopie in Bibliothek "dashcam_haupt" überein.
+    Local override; warning
+    @(60.4000 mm, 123.2000 mm): Footprint SW1
+[lib_footprint_mismatch]: Footprint "C_0402_1005Metric" stimmt nicht mit Kopie in Bibliothek "Capacitor_SMD" überein.
+    Local override; warning
+    @(70.3000 mm, 105.8000 mm): Footprint C190
+[lib_footprint_mismatch]: Footprint "SW_Push_1P1T_XKB_TS-1187A" stimmt nicht mit Kopie in Bibliothek "dashcam_haupt" überein.
+    Local override; warning
+    @(71.8000 mm, 123.2000 mm): Footprint SW3
+[lib_footprint_mismatch]: Footprint "CP_Radial_D16.0mm_P7.50mm" stimmt nicht mit Kopie in Bibliothek "Capacitor_THT" überein.
+    Local override; warning
+    @(153.5000 mm, 113.5000 mm): Footprint C23
+
+** Found 5 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(50.0000 mm, 50.0000 mm): Zone "GND_F.Cu" [GND] auf F.Cu, Priorität 0
+    @(50.0000 mm, 50.0000 mm): Zone "GND_F.Cu" [GND] auf F.Cu, Priorität 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(50.0000 mm, 50.0000 mm): Zone "GND_F.Cu" [GND] auf F.Cu, Priorität 0
+    @(50.0000 mm, 50.0000 mm): Zone "GND_F.Cu" [GND] auf F.Cu, Priorität 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(76.3970 mm, 117.2905 mm): Leiterbahn [I2C8_SCL] auf F.Cu, Länge 0.4992 mm
+    @(154.1500 mm, 69.0500 mm): Pad 28 [I2C8_SCL] von U13 auf F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(76.0625 mm, 114.7500 mm): Pad 25 [GMSL_CFG1] von U30 auf F.Cu
+    @(73.4000 mm, 117.8900 mm): Leiterbahn [GMSL_CFG1] auf F.Cu, Länge 1.4425 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(59.9605 mm, 113.8095 mm): Leiterbahn [USB_DP] auf F.Cu, Länge 0.0841 mm
+    @(74.0000 mm, 132.4700 mm): Pad 105 [USB_DP] von U1 auf F.Cu
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - PTH inside courtyard
+    - NPTH inside courtyard
+
+** End of Report **

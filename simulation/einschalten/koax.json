@@ -1,0 +1,200 @@
+{
+ "U_A_12v6": {
+  "name": "U_A_12v6",
+  "art": "usb",
+  "t_ende": 0.8,
+  "v5_min": 4.79583437,
+  "cam1_min": 4.65457738,
+  "cam3_min": 4.50328136,
+  "cam_aus": false,
+  "i_ein_max": 3.5822298,
+  "i5_max": 7.69762081,
+  "cm5_neustart": false
+ },
+ "U_Bedarf_12v6": {
+  "name": "U_Bedarf_12v6",
+  "art": "usb",
+  "t_ende": 0.8,
+  "v5_min": 4.79583437,
+  "cam1_min": 4.65457738,
+  "cam3_min": 4.50328136,
+  "cam_aus": false,
+  "i_ein_max": 3.5822298,
+  "i5_max": 7.69762081,
+  "cm5_neustart": false
+ },
+ "U_Bedarf_9v_E": {
+  "name": "U_Bedarf_9v_E",
+  "art": "usb",
+  "t_ende": 0.8,
+  "v5_min": 4.79577334,
+  "cam1_min": 4.60352612,
+  "cam3_min": 4.39293245,
+  "cam_aus": false,
+  "i_ein_max": 5.51577444,
+  "i5_max": 8.0934075,
+  "cm5_neustart": false
+ },
+ "U_E_9v_worst": {
+  "name": "U_E_9v_worst",
+  "art": "usb",
+  "t_ende": 0.8,
+  "v5_min": 4.79457949,
+  "cam1_min": 4.60247687,
+  "cam3_min": 4.39206993,
+  "cam_aus": false,
+  "i_ein_max": 5.69602039,
+  "i5_max": 8.32797327,
+  "cm5_neustart": false
+ },
+ "U_F4_6v_100ms": {
+  "name": "U_F4_6v_100ms",
+  "art": "usb",
+  "t_ende": 1.3,
+  "v5_min": 4.8578,
+  "cam1_min": 4.7168479,
+  "cam3_min": 4.56416378,
+  "cam_aus": false,
+  "i_ein_max": 4.01389022,
+  "i5_max": 4.04224965,
+  "cm5_neustart": false
+ },
+ "U_F6_6v_1s": {
+  "name": "U_F6_6v_1s",
+  "art": "usb",
+  "t_ende": 3.0,
+  "v5_min": 4.8578,
+  "cam1_min": 4.7168479,
+  "cam3_min": 4.56416378,
+  "cam_aus": false,
+  "i_ein_max": 3.87900351,
+  "i5_max": 4.04371336,
+  "cm5_neustart": false
+ },
+ "U_F7_5v_100ms": {
+  "name": "U_F7_5v_100ms",
+  "art": "usb",
+  "t_ende": 1.3,
+  "v5_min": 4.1658561,
+  "cam1_min": 3.99935961,
+  "cam3_min": 3.81566385,
+  "cam_aus": false,
+  "i_ein_max": 4.75271575,
+  "i5_max": 4.65470792,
+  "cm5_neustart": false
+ },
+ "U_F9_8v_1s": {
+  "name": "U_F9_8v_1s",
+  "art": "usb",
+  "t_ende": 3.0,
+  "v5_min": 4.8578,
+  "cam1_min": 4.7168479,
+  "cam3_min": 4.56416378,
+  "cam_aus": false,
+  "i_ein_max": 2.80630395,
+  "i5_max": 4.04371336,
+  "cm5_neustart": false
+ },
+ "U_F10_7v_1s": {
+  "name": "U_F10_7v_1s",
+  "art": "usb",
+  "t_ende": 3.0,
+  "v5_min": 4.8578,
+  "cam1_min": 4.7168479,
+  "cam3_min": 4.56416378,
+  "cam_aus": false,
+  "i_ein_max": 3.25419,
+  "i5_max": 4.04371336,
+  "cm5_neustart": false
+ },
+ "KS_A_12v6": {
+  "name": "KS_A_12v6",
+  "art": "boost",
+  "t_ende": 0.8,
+  "v5_min": 4.7954615,
+  "cam_aus": false,
+  "i_ein_max": 3.67180665,
+  "i5_max": 7.90111369,
+  "cm5_neustart": false
+ },
+ "KS_Bedarf_12v6": {
+  "name": "KS_Bedarf_12v6",
+  "art": "boost",
+  "t_ende": 0.8,
+  "v5_min": 4.7954615,
+  "cam_aus": false,
+  "i_ein_max": 3.67180665,
+  "i5_max": 7.90111369,
+  "cm5_neustart": false
+ },
+ "KS_Bedarf_9v_E": {
+  "name": "KS_Bedarf_9v_E",
+  "art": "boost",
+  "t_ende": 0.8,
+  "v5_min": 4.79534996,
+  "cam_aus": false,
+  "i_ein_max": 5.71947758,
+  "i5_max": 8.39075144,
+  "cm5_neustart": false
+ },
+ "KS_E_9v_worst": {
+  "name": "KS_E_9v_worst",
+  "art": "boost",
+  "t_ende": 0.8,
+  "v5_min": 4.79532158,
+  "cam_aus": false,
+  "i_ein_max": 5.89227047,
+  "i5_max": 8.62651141,
+  "cm5_neustart": false
+ },
+ "KS_F4_6v_100ms": {
+  "name": "KS_F4_6v_100ms",
+  "art": "boost",
+  "t_ende": 1.3,
+  "v5_min": 4.8578,
+  "cam_aus": false,
+  "i_ein_max": 4.25798977,
+  "i5_max": 4.27520333,
+  "cm5_neustart": false
+ },
+ "KS_F6_6v_1s": {
+  "name": "KS_F6_6v_1s",
+  "art": "boost",
+  "t_ende": 3.0,
+  "v5_min": 4.8578,
+  "cam_aus": false,
+  "i_ein_max": 4.1009039,
+  "i5_max": 4.27666696,
+  "cm5_neustart": false
+ },
+ "KS_F7_5v_100ms": {
+  "name": "KS_F7_5v_100ms",
+  "art": "boost",
+  "t_ende": 1.3,
+  "v5_min": 4.08830328,
+  "cam_aus": false,
+  "i_ein_max": 4.98086605,
+  "i5_max": 4.89754316,
+  "cm5_neustart": false
+ },
+ "KS_F9_8v_1s": {
+  "name": "KS_F9_8v_1s",
+  "art": "boost",
+  "t_ende": 3.0,
+  "v5_min": 4.8578,
+  "cam_aus": false,
+  "i_ein_max": 2.95231819,
+  "i5_max": 4.27666696,
+  "cm5_neustart": false
+ },
+ "KS_F10_7v_1s": {
+  "name": "KS_F10_7v_1s",
+  "art": "boost",
+  "t_ende": 3.0,
+  "v5_min": 4.8578,
+  "cam_aus": false,
+  "i_ein_max": 3.42825211,
+  "i5_max": 4.27666696,
+  "cm5_neustart": false
+ }
+}

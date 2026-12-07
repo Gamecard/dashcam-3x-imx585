@@ -1,0 +1,24 @@
+Innenraum-Kameraplatine: Temperaturen in °C (Bauteil = Platine am Ort + P × R, ANNAHME-Wärmewiderstände)
+Szenario                                                                                        Luft MAX96717   U2 3V3    ESP32  Lichts.   Sensor   Pl.max   P Platine / mit Sensor+Sonne [W]
+A Fahrt mit Klima (Kabine 30 °C), Sonne, Bildschirm an                                            55       84       83       76       74       65       79   1.25 / 4.65
+B Fahrt ohne Klima (Kabine 45 °C), Sonne, Bildschirm an                                           70       99       98       91       89       80       94   1.25 / 4.65
+C wie B, mit Lüfter                                                                               50       73       73       66       64       60       69   1.25 / 4.65
+D Geparkt in der Sonne (Kabine 65 °C), Parkmodus: Kamera an, ESP32 schläft, Bildschirm aus        88      111      110       95       95       98      107   0.79 / 4.19
+E wie D, mit Lüfter                                                                               70       90       89       75       75       80       85   0.79 / 4.19
+F wie D, Kabine 75 °C (Scheibenoberkante)                                                         98      121      120      105      105      108      117   0.79 / 4.19
+G wie D, aber ESP32 wach (0,33 W)                                                                 90      117      117      109      106      100      113   1.18 / 4.58
+H wie D, helles Gehäuse (Sonne 0,8 W)                                                             79      103      101       87       87       89       98   0.79 / 2.59
+J wie F (Kabine 75 °C), mit Lüfter                                                                80      100       99       85       85       90       95   0.79 / 4.19
+K wie D, mit Lüfter und hellem Gehäuse                                                            68       88       87       73       73       78       83   0.79 / 2.59
+L wie D, helles Alugehäuse (3 K/W, Sonne 0.8 W), ohne Lüfter                                      73       97       95       81       81       83       92   0.79 / 2.59
+M wie L, Kabine 75 °C                                                                             83      107      105       91       91       93      102   0.79 / 2.59
+I Geparkt in der Sonne, alles aus (nur Aufheizen)                                                 78       78       78       78       78       78       78   0.00 / 2.40
+
+Verluste Szenario A [W]: {'U1': 0.433, 'U3': 0.03, 'L2': 0.02, 'U4': 0.079, 'U2': 0.128, 'L1': 0.085, 'Q3': 0.011, 'U7': 0.038, 'L10': 0.025, 'U6': 0.33, 'U8': 0.003, 'D20': 0.022, 'D21': 0.022, 'D22': 0.022}
+Grenzen: MAX96717 Sperrschicht 125 °C (Datenblatt Rev. 7: Operating Junction Temperature; Umgebung 105 °C); ESP32-S3-WROOM-1-N4 und ALS-PT19 85 °C Umgebung; IMX585-Modul 85 °C Funktion / 60 °C Bildqualität (FRAMOS-Moduldatenblatt laut Websuche, eigenes Modul ungeprüft); Displays 70 °C Betrieb.
+
+Empfindlichkeit Szenario D (Gehäuseluft / MAX96717 / ESP32):
+  Gehäuse 3 K/W (Alu, gut angekoppelt)     Luft  78  MAX96717 101  ESP32  85  Platine max  97
+  Gehäuse 8 K/W (klein, Kunststoff)        Luft  99  MAX96717 122  ESP32 106  Platine max 118
+  h innen 6 (ohne Strahlung zur Gehäusewand) Luft  88  MAX96717 120  ESP32 103  Platine max 115
+  ohne Sonne (Schatten/Sonnenschutz)       Luft  75  MAX96717  99  ESP32  82  Platine max  94

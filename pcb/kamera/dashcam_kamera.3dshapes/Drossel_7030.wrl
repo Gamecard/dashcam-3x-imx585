@@ -1,0 +1,7 @@
+#VRML V2.0 utf8
+# Speicherdrossel 7,3 × 6,6 × 3,0 – eigener Nachbau (Maße laut Datenblatt), Kamera-Träger
+Transform { translation 0.0000 0.0000 0.5906 children [ Shape { appearance Appearance { material Material { diffuseColor 0.22 0.22 0.24 specularColor 0.25 0.25 0.25 shininess 0.35 transparency 0.0 } } geometry Box { size 2.7559 2.5984 1.1811 } } ] }
+Transform { translation -1.3976 0.0000 0.3543 children [ Shape { appearance Appearance { material Material { diffuseColor 0.58 0.58 0.62 specularColor 0.25 0.25 0.25 shininess 0.35 transparency 0.0 } } geometry Box { size 0.1181 1.1811 0.7087 } } ] }
+Transform { translation -1.1880 0.0000 0.0197 children [ Shape { appearance Appearance { material Material { diffuseColor 0.58 0.58 0.62 specularColor 0.25 0.25 0.25 shininess 0.35 transparency 0.0 } } geometry Box { size 0.5512 1.1811 0.0394 } } ] }
+Transform { translation 1.3976 0.0000 0.3543 children [ Shape { appearance Appearance { material Material { diffuseColor 0.58 0.58 0.62 specularColor 0.25 0.25 0.25 shininess 0.35 transparency 0.0 } } geometry Box { size 0.1181 1.1811 0.7087 } } ] }
+Transform { translation 1.1880 0.0000 0.0197 children [ Shape { appearance Appearance { material Material { diffuseColor 0.58 0.58 0.62 specularColor 0.25 0.25 0.25 shininess 0.35 transparency 0.0 } } geometry Box { size 0.5512 1.1811 0.0394 } } ] }

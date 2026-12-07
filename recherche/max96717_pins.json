@@ -1,0 +1,167 @@
+{
+ "1": [
+  "PWDNB",
+  "Eingang",
+  "Power-down aktiv low, 1M Pulldown intern"
+ ],
+ "2": [
+  "MFP0",
+  "I/O",
+  "GPIO0 (Default aus, 1M Pulldown) / SCLK / VTG0"
+ ],
+ "3": [
+  "MFP1/CFG0",
+  "Eingang (Strap)/I/O",
+  "Latch: I2C/UART, RoR/Quarz, Adresse (Tab. 11); danach GPO1/SS1/BNE/VTG1"
+ ],
+ "4": [
+  "MFP2/CFG1",
+  "Eingang (Strap)/I/O",
+  "Latch: STP/Coax, 3/6 Gbps, Tunnel/Pixel (Tab. 12); danach GPO2/RCLKOUT(alt)/DPLL_OUT(alt)/VTG2"
+ ],
+ "5": [
+  "MFP9",
+  "I/O (OD)",
+  "Haupt-I2C SDA / UART RX (40k Pullup VDDIO), alt SDA2_RX2 / ODO9_GPI9"
+ ],
+ "6": [
+  "MFP10",
+  "I/O (OD)",
+  "Haupt-I2C SCL / UART TX (40k Pullup VDDIO), alt SCL2_TX2 / ODO10_GPI10"
+ ],
+ "7": [
+  "VREF",
+  "Analog",
+  "Optionale externe ADC-Referenz 1,25 V; offen lassen wenn ungenutzt"
+ ],
+ "8": [
+  "X1/OSC",
+  "Eingang",
+  "25-MHz-Quarz oder externer Takt; bei RoR offen"
+ ],
+ "9": [
+  "X2",
+  "Ausgang",
+  "Quarz-Anschluss 2; bei RoR oder externem Takt offen"
+ ],
+ "10": [
+  "XRES",
+  "Analog",
+  "402 Ohm 1 % nach GND (Treiber-Kalibrierung)"
+ ],
+ "11": [
+  "VDD18",
+  "Versorgung",
+  "1,8-V-Analogversorgung"
+ ],
+ "12": [
+  "SIOP",
+  "Hochgeschw. I/O",
+  "GMSL2 nichtinvertiert (Coax-Innenleiter / STP+)"
+ ],
+ "13": [
+  "SION",
+  "Hochgeschw. I/O",
+  "GMSL2 invertiert (STP-); im Coax-Modus 100 nF in Reihe mit 49,9 Ohm nach GND"
+ ],
+ "14": [
+  "CAP_VDD",
+  "Versorgung/Ausgang",
+  "Entkopplung interner 1-V-Kern-LDO (nicht speisen)"
+ ],
+ "15": [
+  "VDD",
+  "Versorgung",
+  "Digitalkern 1,0-1,2 V (Spec 0,95-1,26 V)"
+ ],
+ "16": [
+  "VDDIO",
+  "Versorgung",
+  "I/O-Versorgung 1,7-3,6 V"
+ ],
+ "17": [
+  "MFP3",
+  "I/O",
+  "GPIO3 (Default aus) / ADC0 / LOCK / ERRB / VTG3"
+ ],
+ "18": [
+  "MFP4",
+  "I/O",
+  "GPIO4 / RCLKOUT (25/12,5/6,25 MHz) / DPLL_OUT (1-75 MHz) / SS2 / RO / VTG4"
+ ],
+ "19": [
+  "D2P",
+  "MIPI-Eingang",
+  "CSI-2 Daten 2 P (offen wenn unbenutzt)"
+ ],
+ "20": [
+  "D2N",
+  "MIPI-Eingang",
+  "CSI-2 Daten 2 N"
+ ],
+ "21": [
+  "MFP5",
+  "I/O (OD)",
+  "ODO5/GPI5 (Open-Drain-Ausgang oder Eingang) / ADC1 / LMN0"
+ ],
+ "22": [
+  "MFP6",
+  "I/O (OD)",
+  "ODO6/GPI6 / ADC2 / LMN1"
+ ],
+ "23": [
+  "D3P",
+  "MIPI-Eingang",
+  "CSI-2 Daten 3 P"
+ ],
+ "24": [
+  "D3N",
+  "MIPI-Eingang",
+  "CSI-2 Daten 3 N"
+ ],
+ "25": [
+  "D0P",
+  "MIPI-Eingang",
+  "CSI-2 Daten 0 P"
+ ],
+ "26": [
+  "D0N",
+  "MIPI-Eingang",
+  "CSI-2 Daten 0 N"
+ ],
+ "27": [
+  "CKP",
+  "MIPI-Eingang",
+  "CSI-2 Takt P"
+ ],
+ "28": [
+  "CKN",
+  "MIPI-Eingang",
+  "CSI-2 Takt N"
+ ],
+ "29": [
+  "D1P",
+  "MIPI-Eingang",
+  "CSI-2 Daten 1 P"
+ ],
+ "30": [
+  "D1N",
+  "MIPI-Eingang",
+  "CSI-2 Daten 1 N"
+ ],
+ "31": [
+  "MFP7",
+  "I/O",
+  "GPI7 (Default Eingang, 1M Pulldown) / GPIO7 / MOSI / SDA1/RX1 (Pass-Through) / LOCK(alt) / VTG7"
+ ],
+ "32": [
+  "MFP8",
+  "I/O",
+  "GPIO8 (Default Ausgang high, 40k Pullup) / MS / MISO / SCL1/TX1 (Pass-Through) / ERRB(alt) / VTG8"
+ ],
+ "33": [
+  "EP",
+  "Masse",
+  "Exposed Pad = GND (EP als Pin \"33\")"
+ ]
+}

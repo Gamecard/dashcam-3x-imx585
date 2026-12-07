@@ -1,0 +1,82 @@
+J1    8  TYPEC0_SBU1_DC                   GPIO3_C4       -> GPS_RXD
+J1    9  TYPEC0_SSRX1P                                   -> USB3_RX1_P
+J1   11  TYPEC0_SSRX1N                                   -> USB3_RX1_N
+J1   15  TYPEC0_SSTX1P                                   -> USB3_TX1_N
+J1   17  TYPEC0_SSTX1N                                   -> USB3_TX1_P
+J1   18  PWM11_M3                         GPIO3_D5       -> LUEFTER_PWM
+J1   21  TYPEC0_SSRX2P                                   -> USB3_RX2_P
+J1   23  TYPEC0_SSRX2N                                   -> USB3_RX2_N
+J1   24  WIFI_PWR_EN                      GPIO1_D3       -> WLAN_PWREN
+J1   27  TYPEC0_SSTX2P                                   -> USB3_TX2_N
+J1   29  TYPEC0_SSTX2N                                   -> USB3_TX2_P
+J1   34  LCD_PWREN_H                      GPIO4_A3       -> CAM3_KOAX_EIN
+J1   38  GPIO4_A4                         GPIO4_A4       -> CAM1_KOAX_EIN
+J1   39  PCIE20_2_REFCLKP                                -> PCIE_B_CLK_P
+J1   40  GPIO4_A5                         GPIO4_A5       -> CAM2_KOAX_EIN
+J1   41  PCIE20_2_REFCLKN                                -> PCIE_B_CLK_N
+J1   45  USB20_HOST1_DP                                  -> USB_H1_DP
+J1   47  USB20_HOST1_DM                                  -> USB_H1_DM
+J1   51  USB30_2_SSTXP                                   -> PCIE_B_TX_P
+J1   53  USB30_2_SSTXN                                   -> PCIE_B_TX_N
+J1   57  USB30_2_SSRXP                                   -> PCIE_B_RX_P
+J1   59  USB30_2_SSRXN                                   -> PCIE_B_RX_N
+J1   63  USB20_HOST0_DP                                  -> USB_H0_DP
+J1   65  USB20_HOST0_DM                                  -> USB_H0_DM
+J1   69  I2C6_SDA_M3                      GPIO4_B0       -> CAM3_SEL
+J1   92  VCC_3V3_S3                                      -> CM_3V3
+J1   93  GPIO0_C2                         GPIO0_C2       -> CM_ALIVE
+J1   94  GPIO0_D3                         GPIO0_D3       -> LUEFTER_TACHO
+J1   96  CC_INT0_L                        GPIO0_C4       -> USBC_INT_N
+J1   97  TYPEC0_OTG_VBUSDET                              -> USB_VBUSDET
+U13A  21  PWM15_M1                         GPIO4_B3       -> CAM2_SEL
+U13A  24  PCIE20X1_2_WAKEN_M0              GPIO3_D0       -> PCIE_A_WAKE_N
+U13A  28  SPIO_MOSI_M1                     GPIO4_A1       -> PCIE_B_WAKE_N
+U13A  30  SPIO_CLK_M1                      GPIO4_A2       -> PCIE_B_PERST_N
+U13A  31  SPIO_CS0M1                       GPIO4_B2       -> CAM1_SEL
+U13A  34  I2S0_SDO0                        GPIO1_C7       -> I2S_SDO
+U13A  35  I2C8_SCL_M2_CAM                  GPIO1_D6       -> I2C8_SCL
+U13A  36  I2C8_SDA_M2_CAM                  GPIO1_D7       -> I2C8_SDA
+U13A  37  TP_INT_L                         GPIO1_B5       -> CAM_TASTER
+U13A  38  MIPI_CAM2_RST_L                  GPIO1_B3       -> GMSL_LOCK
+U13A  39  TP_RST_L                         GPIO1_B4       -> GMSL_ERRB
+U13A  46  I2S0_SCLK_TX                     GPIO1_C3       -> I2S_SCLK
+U13A  47  MIPI_CAM2_PDN_L                  GPIO1_A7       -> GMSL_PWDN_N
+U13A  48  I2S0_LRCK_TX                     GPIO1_C5       -> I2S_LRCK
+U13A  50  I2S0_MCLK                        GPIO1_C2       -> I2S_MCLK
+U13A  51  UART2_RX_M0                      GPIO0_B6       -> UART2_RX
+U13A  54  I2S0_SDI0                        GPIO1_D4       -> I2S_SDI
+U13A  55  UART2_TX_M0                      GPIO0_B5       -> UART2_TX
+U13A  58  GPIO0_D0                         GPIO0_D0       -> MCU_IRQ_N
+U13A  78  GPIO_VREF                                       -> CM_3V3
+U13A  80  I2C7_SCL_M2                      GPIO3_D2       -> I2C7_SCL
+U13A  82  I2C7_SDA_M2                      GPIO3_D3       -> I2C7_SDA
+U13A  84  VCC_3V3_S3                                      -> CM_3V3
+U13A  86  VCC_3V3_S3                                      -> CM_3V3
+U13A  88  VCC_1V8_S0                                      -> CM_1V8
+U13A  89  PWM4_M0                          GPIO0_C5       -> GPS_PPS
+U13A  90  VCC_1V8_S0                                      -> CM_1V8
+U13A  92  RESET_L                                         -> CM_RESET_N
+U13A  93  SARADC_VIN0_BOOT                                -> CM_MASKROM
+U13A  95  WIFI_LED                         GPIO3_C5       -> GPS_TXD
+U13A  99  PWRON_L                                         -> CM_PWRON_N
+U13A 100  SPIO_MISO_M1                     GPIO4_A0       -> PCIE_B_CLKREQ_N
+U13B 102  PCIE20X1_2_CLKREQN_M0            GPIO3_C7       -> PCIE_A_CLKREQ_N
+U13B 103  TYPEC0_OTG_DM                                   -> USB_DM
+U13B 105  TYPEC0_OTG_DP                                   -> USB_DP
+U13B 109  PCIE20X1_2_PERSTN_M0             GPIO3_D1       -> PCIE_A_PERST_N
+U13B 110  PCIE20_0_REFCLKP                                -> PCIE_A_CLK_P
+U13B 112  PCIE20_0_REFCLKN                                -> PCIE_A_CLK_N
+U13B 115  MIPI_DPHY0_RX_D0N                               -> CSI_D0_N
+U13B 116  PCIE20_0_RXP                                    -> PCIE_A_RX_P
+U13B 117  MIPI_DPHY0_RX_D0P                               -> CSI_D0_P
+U13B 118  PCIE20_0_RXN                                    -> PCIE_A_RX_N
+U13B 121  MIPI_DPHY0_RX_D1N                               -> CSI_D1_N
+U13B 122  PCIE20_0_TXP                                    -> PCIE_A_TX_P
+U13B 123  MIPI_DPHY0_RX_D1P                               -> CSI_D1_P
+U13B 124  PCIE20_0_TXN                                    -> PCIE_A_TX_N
+U13B 127  MIPI_DPHY0_RX_CLKN                              -> CSI_CLK_N
+U13B 129  MIPI_DPHY0_RX_CLKP                              -> CSI_CLK_P
+U13B 133  MIPI_DPHY0_RX_D2N                               -> CSI_D2_N
+U13B 135  MIPI_DPHY0_RX_D2P                               -> CSI_D2_P
+U13B 139  MIPI_DPHY0_RX_D3N                               -> CSI_D3_N
+U13B 141  MIPI_DPHY0_RX_D3P                               -> CSI_D3_P
